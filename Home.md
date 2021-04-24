@@ -12,6 +12,7 @@
     <ul>
       <li><a href="https://docs.google.com/document/d/1DwY-4ZiQ6jPlF17-f4jHaGrpDp7ySv31g0-T7Y679a0/edit?usp=sharing">GankenKun ver3.0 ハードウェアマニュアル</a></il>
       <li><a href="https://docs.google.com/document/d/1YkK3m_hvlFeyhzPrVuf-rmctDW1-Xzn8W6vpdlYz-TA/edit?usp=sharing">GankenKun部品追加工について</a></il>
+      <li><a href="https://docs.google.com/document/d/1YkK3m_hvlFeyhzPrVuf-rmctDW1-Xzn8W6vpdlYz-TA/edit?usp=sharing"></a></il>
     </ul>
 </ul>
 
