@@ -22,7 +22,6 @@
   <li><h3><a href="https://github.com/citbrains/OpenPlatform_ver3_0/wiki/%E3%81%AF%E3%81%98%E3%82%81%E3%81%AB(%E9%9B%BB%E5%AD%90%E5%9B%9E%E8%B7%AF)">はじめに</a></h3></il>
   <li><h3><a href="https://github.com/citbrains/OpenPlatform_ver3_0/wiki/%E9%9B%BB%E5%AD%90%E5%9B%9E%E8%B7%AF%E3%81%AE%E6%A7%8B%E6%88%90">電子回路の構成</a></h3></il>
   <li><h3><a href="https://github.com/citbrains/OpenPlatform_ver3_0/wiki/Jetson">Jetson</a></h3></il>
-  <li><h3><a href="https://github.com/citbrains/OpenPlatform_ver3_0/wiki/%E3%82%AB%E3%83%A1%E3%83%A9">カメラ</a></h3></il>
   <li><h3><a href="https://github.com/citbrains/OpenPlatform_ver3_0/wiki/%E7%84%A1%E7%B7%9A%E9%80%9A%E4%BF%A1">無線通信</a></h3></il>
   <li><h3><a href="https://github.com/citbrains/OpenPlatform_ver3_0/wiki/%E9%9B%BB%E6%BA%90%E5%9B%9E%E8%B7%AF">電源回路</a></h3></il>
   <li><h3><a href="https://github.com/citbrains/OpenPlatform_ver3_0/wiki/%E3%82%B9%E3%82%A4%E3%83%83%E3%83%81%E5%9B%9E%E8%B7%AF">スイッチ回路</a></h3></il>
