@@ -23,4 +23,4 @@
 <br>
 <img src="https://images.ipros.jp/public/product/image/f89/2000195894/IPROS1758611328690613581.jpg?h=220&w=220" width="480">
 <br>
-図2-6 GankenKunに搭載しているカメラ <a href="https://twitter.com/messages/811780674227081216-811780674227081216/media/1386523374696812550">KBCR-S02MU</a>
+図2-6 GankenKunに搭載しているカメラ <a href="https://www.shikino.co.jp/products/product-kbcr-s02mu.php">KBCR-S02MU</a>
