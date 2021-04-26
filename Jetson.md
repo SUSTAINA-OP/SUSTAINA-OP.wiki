@@ -21,6 +21,6 @@
 <br />
 
 <br>
-<img src="https://ton.twitter.com/1.1/ton/data/dm/1386523374696812550/1386523369558863879/EmupPJFZ.jpg:large" width="480">
+<img src="https://lh4.googleusercontent.com/d7ef6iNXyIvPOuLdimvCiMKa9ubd5CirWhX6Kd99ahFecnpGcOFc_b6gXQyGY5s__k4NHee2bZEvWLSJCLynIe_diFuSPXepwfPRvl-duXwHEw7EOYPjc1gcGZXFTAtVenTCAfMF" width="480">
 <br>
 図2-6 GankenKunに搭載しているカメラ <a href="https://www.shikino.co.jp/products/product-kbcr-s02mu.php">KBCR-S02MU</a>
