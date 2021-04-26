@@ -18,3 +18,9 @@
 <img src="https://lh3.googleusercontent.com/z6ipIfqMvMRkZ2QyOxVt9dgr-U7f-ZzL7yRUoH4qVmZ_YZb6zC6NreZcNIBAYf-ybr2att1rwCelqwqAKlQGSQu1iTw0ACSUwhnltlJb" width="480">
 <br>
 図2-5 実際に搭載しているJetson TX2
+<br />
+
+<br>
+<img src="https://images.ipros.jp/public/product/image/f89/2000195894/IPROS1758611328690613581.jpg?h=220&w=220" width="480">
+<br>
+図2-6 GankenKunに搭載しているカメラ KBCR-S02MU
