@@ -5,7 +5,7 @@
   <li><h3><a href="https://github.com/citbrains/OpenPlatform_ver3_0/wiki/%E3%81%AF%E3%81%98%E3%82%81%E3%81%AB(%E3%83%A1%E3%82%AB%E3%83%8B%E3%82%BA%E3%83%A0)">はじめに</a></h3></il>
   <li><h3><a href="https://github.com/citbrains/OpenPlatform_ver3_0/wiki/GankenKun%E3%81%AE%E3%82%B3%E3%83%B3%E3%82%BB%E3%83%97%E3%83%88">GankenKunのコンセプト</a></h3></il>
   <li><h3><a href="https://github.com/citbrains/OpenPlatform_ver3_0/wiki/GankenKun%E3%81%AE%E3%83%90%E3%83%BC%E3%82%B8%E3%83%A7%E3%83%B3">GankenKunのバージョン</a></h3></il>
-  <li><h3><a href="https://github.com/citbrains/OpenPlatform_ver3_0/wiki/%E3%83%A1%E3%82%AB%E3%83%8B%E3%82%BA%E3%83%A0%E3%81%AE%E6%A7%8B%E6%88%90">メカニズムの構成</a></h3></il>
+  <li><h3><a href="https://github.com/citbrains/OpenPlatform_ver3_0/wiki/%E3%83%A1%E3%82%AB%E3%83%8B%E3%82%BA%E3%83%A0%E3%81%AE%E6%A6%82%E8%A6%81">メカニズムの概要</a></h3></il>
   <li><h3><a href="https://github.com/citbrains/OpenPlatform_ver3_0/wiki/%E3%82%B5%E3%83%BC%E3%83%9C%E3%83%A2%E3%83%BC%E3%82%BF">サーボモータ</a></h3></il>
   <li><h3><a href="https://github.com/citbrains/OpenPlatform_ver3_0/wiki/%E8%A3%BD%E4%BD%9C">製作</a></h3></il>
   <li><h3>資料</h3></il>
