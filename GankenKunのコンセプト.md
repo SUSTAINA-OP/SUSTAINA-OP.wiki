@@ -75,3 +75,7 @@
 
 <img src="https://user-images.githubusercontent.com/53966307/120929570-80e25a00-c724-11eb-9ae7-cea5a7649746.png" width="640">
 
+動画 
+テクニカルチャレンジ-High Jump  
+[![テクニカルチャレンジ-High Jump](https://img.youtube.com/vi/yErFJKHcalQ/maxresdefault.jpg)](https://youtu.be/yErFJKHcalQ)
+[![テクニカルチャレンジ-Push Recovery](https://img.youtube.com/vi//maxresdefault.jpg)](https://youtu.be/yErFJKHcalQ)
