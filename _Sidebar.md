@@ -6,7 +6,7 @@
   <li><h3><a href="https://github.com/citbrains/OpenPlatform_ver3_0/wiki/GankenKun%E3%81%AE%E3%83%90%E3%83%BC%E3%82%B8%E3%83%A7%E3%83%B3">GankenKunのバージョン</a></h3></il>
   <li><h3><a href="https://github.com/citbrains/OpenPlatform_ver3_0/wiki/%E3%83%A1%E3%82%AB%E3%83%8B%E3%82%BA%E3%83%A0%E3%81%AE%E6%A6%82%E8%A6%81">メカニズムの概要</a></h3></il>
   <li><h3><a href="https://github.com/citbrains/OpenPlatform_ver3_0/wiki/%E3%82%B5%E3%83%BC%E3%83%9C%E3%83%A2%E3%83%BC%E3%82%BF">サーボモータ</a></h3></il>
-  <li><h3><a href="https://github.com/citbrains/OpenPlatform_ver3_0/wiki/%E8%A3%BD%E4%BD%9C">製作</a></h3></il>
+  <li><h3><a href="https://github.com/citbrains/OpenPlatform_ver3_0/wiki/%E5%88%87%E5%89%8A">切削</a></h3></il>
   <li><h3>資料</h3></il>
     <ul>
       <li><a href="https://docs.google.com/document/d/1DwY-4ZiQ6jPlF17-f4jHaGrpDp7ySv31g0-T7Y679a0/edit?usp=sharing">GankenKun ver3.0 ハードウェアマニュアル</a></il>
