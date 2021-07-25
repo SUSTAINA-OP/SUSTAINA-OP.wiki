@@ -12,7 +12,7 @@
       <li><a href="https://docs.google.com/document/d/1DwY-4ZiQ6jPlF17-f4jHaGrpDp7ySv31g0-T7Y679a0/edit?usp=sharing">GankenKun ver3.0 ハードウェアマニュアル</a></il>
       <li><a href="https://docs.google.com/document/d/1YkK3m_hvlFeyhzPrVuf-rmctDW1-Xzn8W6vpdlYz-TA/edit?usp=sharing">GankenKun部品追加工について</a></il>
       <li><a href="https://github.com/citbrains/OpenPlatform_ver3_0/wiki/Kondo%E2%80%98s-B3M-series-servo-motors-NT-curve-derivation-experiment">B3M-series-servo-motors-NT-curve-derivation-experiment</a></il>
-        <li><a href="https://github.com/citbrains/OpenPlatform_ver3_0/wiki/%E3%81%AF%E3%81%98%E3%82%81%E3%81%AB(%E3%83%A1%E3%82%AB%E3%83%8B%E3%82%BA%E3%83%A0)">1年生向け</a></il>
+        <li><a href="https://github.com/citbrains/OpenPlatform_ver3_0/wiki/%E4%B8%80%E5%B9%B4%E7%94%9F%E3%81%AB%E5%90%91%E3%81%91%E3%81%A6(%E3%83%A1%E3%82%AB%E3%83%8B%E3%82%BA%E3%83%A0)">1年生に向けて</a></il>
       <li><a href="https://docs.google.com/document/d/1YkK3m_hvlFeyhzPrVuf-rmctDW1-Xzn8W6vpdlYz-TA/edit?usp=sharing"></a></il>
     </ul>
 </ul>
