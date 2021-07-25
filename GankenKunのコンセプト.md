@@ -78,4 +78,4 @@
 動画 
 テクニカルチャレンジ-High Jump  
 [![テクニカルチャレンジ-High Jump](https://img.youtube.com/vi/yErFJKHcalQ/maxresdefault.jpg)](https://youtu.be/yErFJKHcalQ)
-[![テクニカルチャレンジ-Push Recovery](https://img.youtube.com/vi//maxresdefault.jpg)](https://youtu.be/yErFJKHcalQ)
+
