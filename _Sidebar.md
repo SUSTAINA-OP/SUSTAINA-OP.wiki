@@ -23,7 +23,7 @@
   <li><h3><a href="https://github.com/citbrains/OpenPlatform_ver3_0/wiki/%E7%84%A1%E7%B7%9A%E9%80%9A%E4%BF%A1">無線通信</a></h3></il>
   <li><h3><a href="https://github.com/citbrains/OpenPlatform_ver3_0/wiki/%E9%9B%BB%E6%BA%90%E3%83%BB%E3%82%B9%E3%82%A4%E3%83%83%E3%83%81%E5%9B%9E%E8%B7%AF">電源・スイッチ回路</a></h3></il>
   <li><h3><a href="https://github.com/citbrains/OpenPlatform_ver3_0/wiki/%E3%83%90%E3%83%83%E3%83%86%E3%83%AA">バッテリ</a></h3></il>
-  <li><h3><a href="https://github.com/citbrains/OpenPlatform_ver3_0/wiki/%E5%9B%9E%E8%B7%AFtest">回路構成概要</a></h3></il>
+
   <li><h3><a href="https://github.com/citbrains/OpenPlatform_ver3_0/wiki/%E5%9B%9E%E8%B7%AF%E6%A7%8B%E6%88%90%E3%83%BB%E9%85%8D%E7%B7%9A%E5%9B%B3">回路構成・配線図</a></h3></il>
   <li><h3><a href="https://github.com/citbrains/OpenPlatform_ver3_0/wiki/%E3%82%AB%E3%83%A1%E3%83%A9">カメラ</a></h3></il>
   <li><h3><a href="https://github.com/citbrains/OpenPlatform_ver3_0/wiki/JETSON%EF%BC%8B%E6%8B%A1%E5%BC%B5%E5%9F%BA%E6%9D%BF%EF%BC%88CPU%E3%83%9C%E3%83%BC%E3%83%89%EF%BC%89">JETSON＋拡張基板</a></h3></il>
