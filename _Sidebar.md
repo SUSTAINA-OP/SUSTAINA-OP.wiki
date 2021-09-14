@@ -25,11 +25,9 @@
   <li><h3><a href="https://github.com/citbrains/OpenPlatform_ver3_0/wiki/%E9%9B%BB%E6%BA%90%E3%83%BB%E3%82%B9%E3%82%A4%E3%83%83%E3%83%81%E5%9B%9E%E8%B7%AF">電源・スイッチ回路</a></h3></il>
  </il>
   <li><h3><a href="https://github.com/citbrains/OpenPlatform_ver3_0/wiki/%E3%83%90%E3%83%83%E3%83%86%E3%83%AA">バッテリ</a></h3></il>
-  <li><h3>資料</h3></il>
-
-<u1>
   <li><h3><a href="https://github.com/citbrains/OpenPlatform_ver3_0/wiki/%E5%9B%9E%E8%B7%AFtest">回路構成概要</a></h3></il>
-
+  <li><h3>資料</h3></il>
+<u1>
     <ul>
       <li><a href="https://github.com/citbrains/OpenPlatform_ver3_0/wiki/1%E5%B9%B4%E7%94%9F%E3%81%AB%E5%90%91%E3%81%91%E3%81%A6(%E9%9B%BB%E5%AD%90%E5%9B%9E%E8%B7%AF)">1年生に向けて(電子回路)</a></il>
       <li><a href=""></a></il>
