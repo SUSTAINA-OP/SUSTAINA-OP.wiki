@@ -1,3 +1,5 @@
+## 使用機器
+Jetson TX2
 ## 基本性能
 ### CPU
 - デュアルコア NVIDIA Denver 2 64 ビット CPU とクアッドコア Arm® Cortex®-A57 MPCore プロセッサ コンプレックス
