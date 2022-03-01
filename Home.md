@@ -1,1 +1,0 @@
-<h1>Humanoid Robot "SUSTAINA-OP"</h1>
