@@ -4,7 +4,15 @@
 
 <h2 id="pom">POM (ポリアセタール樹脂)</h2>
 
-<h2 id="GFRP">GFRP (エポキシガラス)</h2>
+<h2 id="gfrp">GFRP (エポキシガラス)</h2>
+
+<h2 id="pp">PP（ポリプロピレン）</h2>
+
+[アクリルサンデー PPクラフトシート](https://www.acrysunday.co.jp/product/diy-pla/diy-polypropylene/274/) [カタログ](https://www.acrysunday.co.jp/wp/wp-content/uploads/2020/11/ppcraft.pdf)
+
+- PPクラフトシート PS－4 赤 厚み0.75mm×565mm×980mm
+
+- PPクラフトシート PS－5 青 厚み0.75mm×565mm×980mm
 
 <h1 id="filament">Filament</h1>
 
