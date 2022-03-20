@@ -22,3 +22,9 @@
 [ハイテック(HiTEC) multi charger X2 AC PLUS 260](https://hitecrcd.co.jp/products/x2acplus260/)
 
 <img src="https://hitecrcd.co.jp/images/products/hitec/charger/x2acplus260/x2acplus260_img001.jpg" width="320px">
+
+<h1 id="checker">Checker</h1>
+
+[バッテリーチェッカー 1-7S LiPo LiFe Li-ion NiMH Nicd用](https://www.amazon.co.jp/dp/B07WNKNQWS/ref=cm_sw_r_tw_dp_S1NFXTAJ2V3G029EEX6S?_encoding=UTF8&psc=1)
+
+<img src="https://m.media-amazon.com/images/I/71Xl7k10CDL._AC_SX679_.jpg" width="320px">
