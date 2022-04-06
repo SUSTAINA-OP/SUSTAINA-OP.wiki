@@ -45,7 +45,7 @@
 
 # Electriciteit
 
- - [Arduinoをはじめよう 第3版](https://www.oreilly.co.jp/books/9784873117331/)
+- [Arduinoをはじめよう 第3版](https://www.oreilly.co.jp/books/9784873117331/)
   - 著者：Massimo Banzi
   - 約：船田 巧
   - 定価：2,200円
