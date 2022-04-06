@@ -48,6 +48,8 @@
 
 - [e-con Systems](https://www.e-consystems.com/jp/default-jp.asp)
 
+- [RSコンポーネンツ](https://jp.rs-online.com/web/)
+
 <h2>PCB(プリント基板)</h2>
 
 - [Elecrow](https://www.elecrow.com/)
