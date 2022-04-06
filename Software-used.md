@@ -33,3 +33,9 @@ https://kondo-robot.com/faq/b3m-manager-software-2
 <h1 id="misumi-frames">MISUMI FRAMES</h1>
 
 https://jp.misumi-ec.com/special/alumiframe/frames/pr/
+
+<h1 id="ft_prog">FT_PROG</h1>
+
+https://ftdichip.com/utilities/
+
+[download](https://ftdichip.com/wp-content/uploads/2022/03/FT_Prog_v3.12.14.633-Installer.zip)
