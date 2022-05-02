@@ -1,5 +1,3 @@
-<h1 id="">Configure the FT4232H MINI MODULE to drive the DE pin of the RS-485 transceiver</h1>
-
 FT4232H MINI MODULEをRS485 UARAインターフェースとして使用するためには，RS485トランシーバーのDEピンを駆動させるためにEEPROMの設定を行う必要がある．設定を行う推奨環境はWindows OSである．
 
 <h2>1. モジュールに電源を供給する</h2>
