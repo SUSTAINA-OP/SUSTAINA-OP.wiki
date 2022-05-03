@@ -20,5 +20,11 @@ The robot is being developed with two main objectives in mind.
 
 2. The robot should be easy to manufacture and maintain for long-term use.
 
+<h1>License</h1>
 
+SUSTAINA-OP is provided under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
+
+Examples of attribution : <code>"SUSTAINA-OP" by [Masato Kubotera](https://github.com/MasatoKubotera), [CIT Brains](https://github.com/citbrains) is licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)</code>
+
+<img src="https://mirrors.creativecommons.org/presskit/buttons/88x31/png/by-nc-sa.png" width="320px">
 
