@@ -71,9 +71,7 @@ S2 | 1 | [JF15SP1C](https://www.mouser.jp/ProductDetail/NKK-Switches/JF15SP1C?qs
 
 <h2 id="subcontractors">Subcontractors</h2>
 
-[ELECROW](https://www.elecrow.com/pcb-manufacturing.html)
-
-<h3 id="custom">Custom</h3>
+プリント基板製造は[ELECROW](https://www.elecrow.com/pcb-manufacturing.html)に外注はしました．カスタム仕様は下記の通りです．
 
 - Layer : 2 layers
 - Dimensions : 58 x 22.5
@@ -86,73 +84,85 @@ S2 | 1 | [JF15SP1C](https://www.mouser.jp/ProductDetail/NKK-Switches/JF15SP1C?qs
 - Copper Weight : 1oz
 - PCB Stencil : No
 
-<h3 id="design-rule">Design rule</h3>
+Eagle design rule : [Elecrow Eagle Design Rule](https://www.elecrow.com/download/Elecrow_PCB_eagle_rule.zip)
 
-[Elecrow Eagle Design Rule](https://www.elecrow.com/download/Elecrow_PCB_eagle_rule.zip)
+Eagle CAM file : [Elecrow CAM file](https://www.elecrow.com/download/Elecrow_Gerber_Generater_DrillAlign.zip)
 
-<h3 id="cam-file">CAM file</h3>
+発注用ガーバーファイル : [StartStopSwitch_Ver3_0_2022-04-10.zip](https://github.com/citbrains/SUSTAINA-OP/blob/master/electronics/StartStopSwitch_ver3_0/StartStopSwitch_Ver3_0_2022-04-10.zip)
 
-[Elecrow CAM file](https://www.elecrow.com/download/Elecrow_Gerber_Generater_DrillAlign.zip)
+<h2 id="how-to-make">How to make?</h2>
+
 
 <h2 id="farmware">Farmware</h2>
 
+Arduino互換ボード[SparkFun DEV-12640](https://www.sparkfun.com/products/12640)に書き込むファームフェアは下記にあります．
+
 https://github.com/citbrains/SUSTAINA-OP/tree/master/electronics/StartStopSwitch_ver3_0/firmware
 
-```.cpp
-#include "src/Joystick.h"
+書き込むためには，オープンソースArduinoソフトウェア[Arduino IDE](https://www.arduino.cc/en/software)がインストールされたPC，パソコンとマイコンボード(USB Micro-B端子)をつなぐUSBケーブルが必要になります．
 
-Joystick_ Joystick;
+書き込み手順は下記の通りです．
 
-/*
- * The correspondence between physical buttons and output buttons is as follows.
- * button0 : Start Button
- * button1 : Stop Button
- */
+1. SUSTAINA-OP リポジトリをダウンロードもしくはクローンする．
 
-// button state 0: release ,1:press
-volatile int button0_state = 0;
-volatile int button1_state = 0;
+    [ここ](https://github.com/citbrains/SUSTAINA-OP/archive/refs/heads/master.zip)をクリックするとファームウェアが入ったリポジトリをダウンロード出来ます．
+    ダウンロード後にフォルダを解凍してください．
 
-void setup() {
-  // Initialize Button Pins
-  pinMode(0, INPUT_PULLUP); // Start Button
-  pinMode(1, INPUT_PULLUP); // Stop Button
+    PCにgit環境があれば下記のコマンドでクローン出来ます．
 
-  // Initialize Joystick Library
-  Joystick.begin();
+    ```
+    https://github.com/citbrains/SUSTAINA-OP.git
+    ```
 
-  // Initialize external interrupts
-  attachInterrupt(2, button0_press, FALLING); // pin num 0 -> int.2
-  attachInterrupt(3, button1_press, FALLING); // pin num 1 -> int.3
-  /*
-   * Refer to the following URL for attachInterrupt.
-   * https://www.arduino.cc/en/Reference/AttachInterrupt
-   */
-}
+2. Arduino IDEで<code>SUSTAINA-OP\electronics\StartStopSwitch_ver3_0\firmware\StartStopSwitch</code>階層にあるStartStopSwitch.inoを開く．
 
-void loop() {
-  if(button0_state == 1 && digitalRead(0) == HIGH){
-    Joystick.setButton(0, false);
-    button0_state = 0;
-  }
-      
-      
-  if(button1_state == 1 && digitalRead(1) == HIGH){
-    Joystick.setButton(1, false);
-    button1_state = 0;
-  }     
-}
+    エクスプローラーからStartStopSwitch.inoをクリックして「Aruduino IDE」を選択する．
 
-void button0_press(){
-  Joystick.setButton(0, true);
-  button0_state = 1;
-}
+    <img src="https://user-images.githubusercontent.com/53966390/167298337-1438aa12-6902-4171-98c8-1f9d9a4bd96e.png" width="320px">
 
-void button1_press(){
-  Joystick.setButton(1, true);
-  button1_state = 1;
-}
-```
+    もしくは，Arduino IDEを起動し，「ファイル」→「開く」からStartStopSwitch.inoを選択し開くこともできます．
+
+    <img src="https://user-images.githubusercontent.com/53966390/167298386-a127c0bc-b683-4f3b-b8f3-88a4a99ef6b4.png" width="320px">
+
+3. PCとArduino互換ボード[SparkFun DEV-12640](https://www.sparkfun.com/products/12640)を接続する．
+
+4. 「ツール」→「ボード」で「Arduino Leonardo」，「ツール」→「シリアルポート」でポートを選択する．
+
+    <img src="https://user-images.githubusercontent.com/53966390/167298562-40d18657-8c79-453b-befc-7a3b609dcc22.png" width="320px">
+
+5. 左上の右矢印マーク「マイコンボードに書き込む」をクリックしファームウェアを書き込む．
+
+    <img src="https://user-images.githubusercontent.com/53966390/167298673-1ea51ff0-08f5-472d-b397-fcde3e43257e.png" width="320px">
+
+    下欄に「ボードへの書き込みが完了しました。」と表示されれば完了．
+
+    よくあるトラブルとして下図のように「src/Joystick.h:No such file or directory」が表示されることがある．これは，必要なライブラリが指定箇所に存在していないことを意味している．ファームウェア「StartStopSwitch.ino」と同じ階層にsrcディレクトリさらにその中にライブラリ群がある必要があるため，ソースコードのコピペだけでは書き込むことができないので注意が必要である．
+
+    <img src="https://user-images.githubusercontent.com/53966390/167298876-612a8233-b7d2-4a27-bede-84429a6cc97a.png" width="320px">
+
+<h2 id="operation-check">Operation check</h2>
+
+windowsで動作確認するためには，[Arduino Leonardo/Micro As Game Controller/Joystick](https://www.instructables.com/Arduino-LeonardoMicro-as-Game-ControllerJoystick/)を参考にした手順で確認できる．
+
+1. <code>コントロール パネル\ハードウェアとサウンド\デバイスとプリンター</code>に「Arduino Leonardo」と表示・認識される．
+
+    <img src="https://user-images.githubusercontent.com/53966390/159156349-8534b606-247a-485b-9ffd-c92a05102fb8.png" width="320px">
+
+2. 「Arduino Leonardo」を右クリックし，ゲームコントローラの設定を開く．
+    
+    <img src="https://user-images.githubusercontent.com/53966390/159156480-7c3fd292-fdac-4097-a808-127f05cbbd4f.png" width="320px">
+
+3. 「ゲームコントローラー」ウィンドウ中のArduino Leonardoをクリックし，「Arduino Leonardoのプロパティ」を表示させる．
+
+    <img src="https://user-images.githubusercontent.com/53966390/159156455-7328e1db-c656-4699-be70-1de67f1653cf.png" width="320px">
+
+4. ボタンを押下してプロパティ上の「ボタン」項目が下記の画像のように変化することを確認する．
+
+    Under construction...
+
+    <img src="" width="320px">「緑（スタート）押下」
+
+    <img src="" width="320px">「赤（スタート）押下」
 
 <h2 id="note">Note</h2>
 
