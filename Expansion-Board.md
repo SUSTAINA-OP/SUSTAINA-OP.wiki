@@ -88,4 +88,10 @@ Eagle CAM file : [Elecrow CAM file](https://www.elecrow.com/download/Elecrow_Ger
 
 <h2 id="note">Note</h2>
 
+<h3 id="usb-hub">USB-HUB</h3>
+
+ExpansionBoard Ver1.1には，FE1.1 USB 2.0 High Speed 4-Port HUB Controllerを使ったUSB-HUBが実装されている．
+
+<h3 id="mpu9250">MPU9250</h3>
+
 <h2 id="reference-site">Reference site</h2>
