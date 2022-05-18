@@ -1,5 +1,3 @@
-<meta name="google-site-verification" content="9E0WRaw0v87bMaBzIC_VxlQipBEZE2kAuDf5HQcWHuE" />
-
 SUSTAINA-OP is an open platform robot developed by CIT Brains for RoboCup Humanoid League KidSize.
 
 <h1>What is CIT Brains?</h1>
