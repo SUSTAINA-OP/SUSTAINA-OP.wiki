@@ -45,6 +45,7 @@
 
 <ul>
   <li><a href="https://github.com/citbrains/SUSTAINA-OP/wiki/Supplier">Supplier</a></il>
+  <li><a href="https://github.com/citbrains/SUSTAINA-OP/wiki/Camera">Camera</a></il>
 </ul>
 
 <!-- 
