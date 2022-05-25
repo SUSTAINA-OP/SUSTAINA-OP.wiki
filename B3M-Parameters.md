@@ -1,0 +1,118 @@
+<table bgcolor="#cccccc">
+    <tr>
+        <th>Type</th>
+        <th colspan="3">Parameter name</th>
+        <th>B3M-SC-1170-A</th>
+        <th>B3M-SB/SC-1040-A</th>
+    </tr>
+    <tr>
+        <td>System</td>
+        <td colspan="3">Pos Minmum [deg]</td>
+        <td colspan="2" align="center">-32,000</td>
+    </tr>
+    <tr>
+        <td>System</td>
+        <td colspan="3">Pos Maximum [deg]</td>
+        <td colspan="2" align="center">32,000</td>
+    </tr>
+    <tr>
+        <td>System</td>
+        <td colspan="3">Baudrate [bps]</td>
+        <td colspan="2" align="center">3,000,000</td>
+    </tr>
+    <tr>
+        <td>Motor Status</td>
+        <td colspan="3">PWM Frequency [Hz]</td>
+        <td colspan="2" align="center">8,000</td>
+    </tr>
+    <tr>
+        <td>System</td>
+        <td colspan="3">Dead Band [deg]</td>
+        <td colspan="2" align="center">15</td>
+    </tr>
+    <tr>
+        <td>System</td>
+        <td colspan="3">PWM Limit [%]</td>
+        <td colspan="2" align="center">100</td>
+    </tr>
+    <tr>
+        <td rowspan="15">Servo Paramters</td>
+        <td rowspan="15">Gain Preset</td>
+        <td rowspan="5">No.0</td>
+        <td>Kp</td>
+        <td>42,000</td>
+        <td>35,000</td>
+    </tr>
+    <tr>
+        <td>Kd</td>
+        <td>400</td>
+        <td>500</td>
+    </tr>
+    <tr>
+        <td>Ki</td>
+        <td>1,000</td>
+        <td>1,800</td>
+    </tr>
+    <tr>
+        <td>Static Friction</td>
+        <td>0</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Dynamic Friction</td>
+        <td>0</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td rowspan="5">No.1</td>
+        <td>Kp</td>
+        <td>0</td>
+        <td>5,500</td>
+    </tr>
+    <tr>
+        <td>Kd</td>
+        <td>0</td>
+        <td>100</td>
+    </tr>
+    <tr>
+        <td>Ki</td>
+        <td>0</td>
+        <td>580</td>
+    </tr>
+    <tr>
+        <td>Static Friction</td>
+        <td>0</td>
+        <td>100</td>
+    </tr>
+    <tr>
+        <td>Dynamic Friction</td>
+        <td>0</td>
+        <td>50</td>
+    </tr>
+    <tr>
+        <td rowspan="5">No.2</td>
+        <td>Kp</td>
+        <td>42,000</td>
+        <td>100,000</td>
+    </tr>
+    <tr>
+        <td>Kd</td>
+        <td>750</td>
+        <td>500</td>
+    </tr>
+    <tr>
+        <td>Ki</td>
+        <td>6,000</td>
+        <td>10,000</td>
+    </tr>
+    <tr>
+        <td>Static Friction</td>
+        <td>0</td>
+        <td>100</td>
+    </tr>
+    <tr>
+        <td>Dynamic Friction</td>
+        <td>50</td>
+        <td>50</td>
+    </tr>
+</table>
