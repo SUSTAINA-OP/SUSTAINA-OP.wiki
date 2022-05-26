@@ -8,7 +8,12 @@
 <ul>
   <li><h2>Mechanism</h2></il>
     <ul>
-      <li><a href="https://github.com/citbrains/SUSTAINA-OP/wiki/IRU-S-Series-Processing-Method">IRU-S Series Processing Method</a></il>
+      <li><a href="https://github.com/citbrains/SUSTAINA-OP/wiki/Material">Material</a></il>
+      <li><a href="https://github.com/citbrains/SUSTAINA-OP/wiki/Screw">Screw</a></il>
+      <li><a href="https://github.com/citbrains/SUSTAINA-OP/wiki/Insert-nut">Insert nut</a></il>
+        <ul>
+          <li><a href="https://github.com/citbrains/SUSTAINA-OP/wiki/IRU-S-Series-Processing-Method">IRU-S Series Processing Method</a></il>
+        </ul>
     </ul>
 
   <li><h2>Electric</h2></il>
@@ -24,7 +29,8 @@
 
 <h1>Software</h1>
 <ul>
-  <li><h2>Inventor</h2></il>
+  <li><a href="https://github.com/citbrains/SUSTAINA-OP/wiki/Software-used">Software used</a></il>
+  <li>Inventor</il>
   <ul>
     <li><a href="https://github.com/citbrains/SUSTAINA-OP/wiki/Packaging-with-Pack-and-Go">Packaging with Pack and Go</a></il>
   </ul>
@@ -50,7 +56,8 @@
     <li><a href="https://github.com/citbrains/SUSTAINA-OP/wiki/Camera-module">Camera module</a></il>
     <li><a href="https://github.com/citbrains/SUSTAINA-OP/wiki/Camera-lens">Camera lens</a></il>
     <li><a href="https://github.com/citbrains/SUSTAINA-OP/wiki/Camera-cable">Camera cable</a></il>
-  </ul> 
+  </ul>
+  <li><a href="https://github.com/citbrains/SUSTAINA-OP/wiki/Battery">Battery</a></il>
 </ul>
 
 <h1>Others</h1>
