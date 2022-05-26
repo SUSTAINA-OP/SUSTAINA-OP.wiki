@@ -38,6 +38,10 @@
   <li><a href="https://github.com/citbrains/SUSTAINA-OP/wiki/FT4232H-MINI-MODULE">FT4232H MINI MODULE</a></il>
   <ul>
     <li><a href="https://github.com/citbrains/SUSTAINA-OP/wiki/Configure-the-FT4232H-MINI-MODULE-to-drive-the-DE-pin-of-the-RS485-transceiver">Configure the FT4232H MINI MODULE to drive the DE pin of the RS485 transceiver</a></il>
+  </ul>
+  <li>B3M Series</il>
+  <ul>
+    <li><a href="https://github.com/citbrains/SUSTAINA-OP/wiki/B3M-Parameters">B3M Parameters</a></il>
   </ul> 
 </ul>
 
