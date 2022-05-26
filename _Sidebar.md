@@ -37,7 +37,7 @@
   <li><a href="https://github.com/citbrains/SUSTAINA-OP/wiki/NVIDIA-Jetson-Xavier NX">NVIDIA Jetson Xavier NX</a></il>
   <li><a href="https://github.com/citbrains/SUSTAINA-OP/wiki/FT4232H-MINI-MODULE">FT4232H MINI MODULE</a></il>
   <ul>
-    <li><a href="https://github.com/citbrains/SUSTAINA-OP/wiki/Configure-the-FT4232H-MINI-MODULE-to-drive-the-DE-pin-of-the-RS485-transceiver">Configure the FT4232H MINI MODULE to drive the DE pin of the RS485 transceiver</a></il>
+    <li><a href="https://github.com/citbrains/SUSTAINA-OP/wiki/FT4232H-MINI-MODULE-setting">FT4232H MINI MODULE setting</a></il>
   </ul>
   <li>B3M Series</il>
   <ul>
