@@ -73,7 +73,7 @@ SUSTAINAを組み立て・保守するために必要な工具などを記載す
 - [アネックス(ANEX) カラービット 六角ネジとりビット（取替用） H2.5mm用 AK-22NH-2.5](http://www.anextool.co.jp/item/ak-22nh-2-5) 定価(税抜) 800 円
 <img src="http://www.anextool.co.jp/files/AK-22NH-2.5.jpg" width="160px">
 
-<h2 id="bit-tool-option">オプション</h2>
+<h2 id="bit-tool-option">その他</h2>
 
 - [アネックス(ANEX) ミニインパクトドライバー　差込角6.35ｍｍ（1/4″）1903](http://www.anextool.co.jp/item/1903) 定価(税抜) 2,400 円
 <img src="http://www.anextool.co.jp/files/1903.jpg" width="160px">
@@ -124,6 +124,11 @@ SUSTAINAを組み立て・保守するために必要な工具などを記載す
 
 - [ベッセル(VESSEL) パワーグリップ トルクスドライバー No.5400TX(T20H×120)](https://vessel.co.jp/product/screwdriver/122861/)
 <img src="https://vessel.co.jp/userfiles/handtools/5400TXT20H.jpg" width="160px">
+
+<h2 id="screwdriver-nut">ナット</h2>
+
+- [ベッセル(VESSEL) 精密ナットドライバー No.TD-52(対辺5.5)](https://vessel.co.jp/product/screwdriver/251366/)
+<img src="https://vessel.co.jp/userfiles/handtools/TD5255.jpg" width="160px">
 
 <h1 id="pliers">ペンチ</h1>
 
