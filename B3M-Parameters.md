@@ -119,7 +119,7 @@
 
 ## Reverse Mode
 
-下記のID:部位に対しては，B3M側で回転方向を反転させるために「Options and Status」->「Servo Option」->「**Reverse**」にチェックを入れてReverse Modeにする必要がある．
+下記のID:部位に対しては，B3M側で回転方向を反転させるために「Options and Status」->「Servo Option」->「**Reverse**」にチェックを入れROMに書き込み，Reverse Modeにする必要がある．
 
 - ID 3 : 右膝下ピッチ軸
 - ID 4 : 右膝上ピッチ軸
