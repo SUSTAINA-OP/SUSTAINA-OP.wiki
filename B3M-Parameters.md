@@ -116,3 +116,17 @@
         <td>50</td>
     </tr>
 </table>
+
+## Reverse Mode
+
+下記のID:部位に対しては，B3M側で回転方向を反転させるために「Options and Status」->「Servo Option」->「**Reverse**」にチェックを入れてReverse Modeにする必要がある．
+
+- ID 3 : 右膝下ピッチ軸
+- ID 4 : 右膝上ピッチ軸
+- ID 7 : 右肩ピッチ軸
+
+- ID 12 : 左膝下ピッチ軸
+- ID 13 : 左膝上ピッチ軸
+- ID 16 : 左肩ピッチ軸
+
+<img src="https://user-images.githubusercontent.com/53966390/171974217-acacdf79-8be3-4fa7-b718-a21bf3b08619.png" width="320px">
