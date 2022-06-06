@@ -44,6 +44,7 @@
   <li><a href="https://github.com/citbrains/SUSTAINA-OP/wiki/FT4232H-MINI-MODULE">FT4232H MINI MODULE</a></il>
   <ul>
     <li><a href="https://github.com/citbrains/SUSTAINA-OP/wiki/FT4232H-MINI-MODULE-setting">FT4232H MINI MODULE setting</a></il>
+    <li><a href="https://github.com/citbrains/SUSTAINA-OP/wiki/FT4232H-MINI-MODULE-factory-setting">FT4232H MINI MODULE factory setting</a></il>
   </ul>
   <li>B3M Series</il>
   <ul>
