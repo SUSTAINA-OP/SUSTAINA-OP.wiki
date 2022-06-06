@@ -148,6 +148,8 @@ https://github.com/citbrains/SUSTAINA-OP/tree/master/electronics/StartStopSwitch
 
 <h2 id="operation-check">Operation check</h2>
 
+<h2 id="operation-check-windows">Windows</h2>
+
 windowsで動作確認するためには，[Arduino Leonardo/Micro As Game Controller/Joystick](https://www.instructables.com/Arduino-LeonardoMicro-as-Game-ControllerJoystick/)を参考にした手順で確認できる．
 
 1. <code>コントロール パネル\ハードウェアとサウンド\デバイスとプリンター</code>に「Arduino Leonardo」と表示・認識される．
@@ -169,6 +171,30 @@ windowsで動作確認するためには，[Arduino Leonardo/Micro As Game Contr
 <img src="https://user-images.githubusercontent.com/53966390/172092114-74f3565c-7861-47e0-bcaf-0d52722176a1.png" width="320px">「赤（スタート）押下」
 
 ※この時に表示されるボタン番号（例：スタート→3，ストップ→2）は，ボタン番号が1から始まっているwindows環境独自の表記であり，ファームウェア・ubuntu OSのボタン番号と異なるため注意．
+
+<h2 id="operation-check-ubuntu">Ubuntu</h2>
+
+[【Ubuntu】ゲームパットを使う](https://blog2.k05.biz/2021/05/ubuntu-gamepad.html)を参考にした手順で確認できる．
+
+1. joystickの導入 下記の2つのパッケージをダウンロード
+```
+sudo apt-get install joystick
+sudo apt-get install jstest-gtk
+```
+- sudo apt-get install joystick　：ドライバー
+- sudo apt-get install jstest-gtk　：動作確認用のアプリjstest-gtk
+
+2. アプリ 「jstest-gtk」を実行すると接続されたゲームパットが表示される．
+
+<img src="https://user-images.githubusercontent.com/53966390/159157921-0dd48b1c-f668-4008-bed4-195b31672113.png" width="320px">
+
+3. 「Arduino LLC Aruduino Leonardo」をクリックする．
+
+4. タクトスイッチを押下して，Bottomsが下記の画像のように変化することを確認する．
+
+Under construction...
+
+<img src="" width="320px">
 
 <h2 id="note">Note</h2>
 
