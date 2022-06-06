@@ -21,7 +21,7 @@ This connection provides the correct 3.3VDC operating voltage for VCCIO on the F
 
 </blockquote>
 
-[FT4232H Mini-Module Data Sheet](https://www.ftdichip.com/Support/Documents/DataSheets/Modules/DS_FT4232H_Mini_Module.pdf)の5ページに記載されている下図の<b>Figure 3.1 FT4232H Mini Module Electrical Connections (Top View)</b>と９ページの<b>Figure 5.1 FT4232H Mini Module Schematic</b>を参照すると接続すべきピン配置がよくわかる．
+[FT4232H Mini-Module Data Sheet](https://www.ftdichip.com/Support/Documents/DataSheets/Modules/DS_FT4232H_Mini_Module.pdf)の5ページに記載されている下図の<b>Figure 3.1 FT4232H Mini Module Electrical Connections (Top View)</b>と９ページの<b>Figure 5.1 FT4232H Mini Module Schematic</b>を参照すると接続すべきピン配置が判断できる．
 
 <blockquote>
 <img src="https://user-images.githubusercontent.com/53966390/161898114-47fa4b25-eb9a-4cab-a996-44ae9be812a0.png" width="320px">「Figure 3.1 FT4232H Mini Module Electrical Connections (Top View)」
@@ -29,9 +29,9 @@ This connection provides the correct 3.3VDC operating voltage for VCCIO on the F
 <img src="https://user-images.githubusercontent.com/53966390/161896394-bd3d80ec-2f09-4ce8-b6ca-aada42ece21f.png" width="320px">「Figure 5.1 FT4232H Mini Module Schematic」
 </blockquote>
 
-実際にオスメスジャンパー線x4，ブレッドボードを使用した電源供給例は下図に示す．
+実際にメスメスジャンパー線x2を用いた電源供給例は下図に示す．
 
-<img src="https://user-images.githubusercontent.com/53966390/162065348-85208bc2-442a-4914-b372-622231c0feeb.png" width="320px">「電源供給例」
+<img src="https://user-images.githubusercontent.com/53966390/172101444-d2d21244-5e57-4519-aef5-aa8fa72de340.jpg" width="320px">「電源供給例」
 
 上記の工程で電源供給を行い，PCに接続するとドライバの更新が自動的に行われる．デバイスマネージャーで確認すると，下図のようにUSB Serial Port(COM3)~USB Serial Port(COM6)などと確認できる．
 
