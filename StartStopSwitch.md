@@ -96,6 +96,9 @@ Eagle CAM file : [Elecrow CAM file](https://www.elecrow.com/download/Elecrow_Ger
 
 <h2 id="how-to-make">How to make?</h2>
 
+下記の動画を参照してください．
+
+https://youtu.be/ntGQOd9pe1A
 
 <h2 id="farmware">Farmware</h2>
 
