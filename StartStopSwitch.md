@@ -19,7 +19,9 @@ Robots competing in the physical competition must be equipped with an emergency 
 デバイスは，ATmega32U4が搭載されたArduino互換ボードである[SparkFun DEV-12640](https://www.sparkfun.com/products/12640)を使用しており，ファームウェアを書き込んだStartStopSwitch ver3.0は<code>ID 2341:8036 Arduino SA Leonardo</code>として認識されます．
 
 [ファームウェア](https://github.com/citbrains/SUSTAINA-OP/tree/master/electronics/StartStopSwitch_ver3_0/firmware/StartStopSwitch)はArduino IDEを用いて[ArduinoJoystickLibrary](https://github.com/MHeironimus/ArduinoJoystickLibrary)をベースに開発されています．
-そのため，緑ボタン（スタート）がジョイスティックのbutton0，赤ボタン（ストップ）がbutton1のボタン押下として処理し接続したコンピュータボードに情報を送信しています．
+そのため，緑ボタン（スタート）がジョイスティックの**button2**，赤ボタン（ストップ）が**button1**のボタン押下として処理し接続したコンピュータボードに情報を送信しています．
+
+ジョイスティックコントローラであるため，デバイスは<code>/dev/input/js0</code>に接続されます．
 
 StartStopSwitch ver3.0は，[ArduinoJoystickLibrary](https://github.com/MHeironimus/ArduinoJoystickLibrary)のごく一部の機能しか利用していなく，Arduino互換ボードを使用しているため，容易に機能を追加実装することができます．Arduino互換ボードはStartStopSwitch ver3.0基板にピンソケットを介して実装されているため容易に挿抜することができます．
 
@@ -67,7 +69,7 @@ M1 | 1 | [110-87-624-41-105101](https://jp.rs-online.com/web/p/dil-sockets/70205
 S1 | 1 | [JF15SP1F](https://www.mouser.jp/ProductDetail/NKK-Switches/JF15SP1F?qs=/ha2pyFadug6XMB03Bkus0Mu9c37rOrIdqRyNSNGAfUzUG04tLkntA==) | タクタイルスイッチ SPST SQ/SQ GREEN
 S2 | 1 | [JF15SP1C](https://www.mouser.jp/ProductDetail/NKK-Switches/JF15SP1C?qs=/ha2pyFadug6XMB03BkuswUPYFG07/KtB9uj2vYZzN2ozyWFBgrvgQ%3D%3D) | タクタイルスイッチ SPST SQ/SQ RED
 
-※細ピンヘッダPHA-1x40SGは1x40ピンのうち1x24ピンのみ使用します．
+※細ピンヘッダPHA-1x40SGは1x40ピンのうち1x24ピンのみ使用します．ニッパー等で切断して用いて下さい．
 
 <h2 id="subcontractors">Subcontractors</h2>
 
@@ -83,6 +85,8 @@ S2 | 1 | [JF15SP1C](https://www.mouser.jp/ProductDetail/NKK-Switches/JF15SP1C?qs
 - Castellated Hole : No
 - Copper Weight : 1oz
 - PCB Stencil : No
+
+※<code>Surface Finish : OSP</code>は発注ミスであり，HASL Lead Freeを推奨します．
 
 Eagle design rule : [Elecrow Eagle Design Rule](https://www.elecrow.com/download/Elecrow_PCB_eagle_rule.zip)
 
@@ -136,9 +140,11 @@ https://github.com/citbrains/SUSTAINA-OP/tree/master/electronics/StartStopSwitch
 
     下欄に「ボードへの書き込みが完了しました。」と表示されれば完了．
 
-    よくあるトラブルとして下図のように「src/Joystick.h:No such file or directory」が表示されることがある．これは，必要なライブラリが指定箇所に存在していないことを意味している．ファームウェア「StartStopSwitch.ino」と同じ階層にsrcディレクトリさらにその中にライブラリ群がある必要があるため，ソースコードのコピペだけでは書き込むことができないので注意が必要である．
+<h3 id="farmware-common-troubles">Common troubles</h3>
 
-    <img src="https://user-images.githubusercontent.com/53966390/167298876-612a8233-b7d2-4a27-bede-84429a6cc97a.png" width="320px">
+よくあるトラブルとして下図のように「src/Joystick.h:No such file or directory」が表示されることがある．これは，必要なライブラリが指定箇所に存在していないことを意味している．ファームウェア「StartStopSwitch.ino」と同じ階層にsrcディレクトリさらにその中にライブラリ群がある必要があるため，ソースコードのコピペだけでは書き込むことができないので注意が必要である．
+
+<img src="https://user-images.githubusercontent.com/53966390/167298876-612a8233-b7d2-4a27-bede-84429a6cc97a.png" width="320px">
 
 <h2 id="operation-check">Operation check</h2>
 
@@ -146,23 +152,23 @@ windowsで動作確認するためには，[Arduino Leonardo/Micro As Game Contr
 
 1. <code>コントロール パネル\ハードウェアとサウンド\デバイスとプリンター</code>に「Arduino Leonardo」と表示・認識される．
 
-    <img src="https://user-images.githubusercontent.com/53966390/159156349-8534b606-247a-485b-9ffd-c92a05102fb8.png" width="320px">
+<img src="https://user-images.githubusercontent.com/53966390/159156349-8534b606-247a-485b-9ffd-c92a05102fb8.png" width="320px">
 
 2. 「Arduino Leonardo」を右クリックし，ゲームコントローラの設定を開く．
     
-    <img src="https://user-images.githubusercontent.com/53966390/159156480-7c3fd292-fdac-4097-a808-127f05cbbd4f.png" width="320px">
+<img src="https://user-images.githubusercontent.com/53966390/159156480-7c3fd292-fdac-4097-a808-127f05cbbd4f.png" width="320px">
 
 3. 「ゲームコントローラー」ウィンドウ中のArduino Leonardoをクリックし，「Arduino Leonardoのプロパティ」を表示させる．
 
-    <img src="https://user-images.githubusercontent.com/53966390/159156455-7328e1db-c656-4699-be70-1de67f1653cf.png" width="320px">
+<img src="https://user-images.githubusercontent.com/53966390/159156455-7328e1db-c656-4699-be70-1de67f1653cf.png" width="320px">
 
 4. ボタンを押下してプロパティ上の「ボタン」項目が下記の画像のように変化することを確認する．
 
-    Under construction...
+<img src="https://user-images.githubusercontent.com/53966390/172092125-2c83699c-f478-4c00-8949-746c7b1b2c41.png" width="320px">「緑（スタート）押下」
 
-    <img src="" width="320px">「緑（スタート）押下」
+<img src="https://user-images.githubusercontent.com/53966390/172092114-74f3565c-7861-47e0-bcaf-0d52722176a1.png" width="320px">「赤（スタート）押下」
 
-    <img src="" width="320px">「赤（スタート）押下」
+※この時に表示されるボタン番号（例：スタート→3，ストップ→2）は，ボタン番号が1から始まっているwindows環境独自の表記であり，ファームウェア・ubuntu OSのボタン番号と異なるため注意．
 
 <h2 id="note">Note</h2>
 
