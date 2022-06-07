@@ -54,6 +54,9 @@ SUSTAINAを組み立て・保守するために必要な工具などを記載す
 - [アネックス(ANEX) ボールポイントカラービット H2.5×100 ACBP-2510](http://www.anextool.co.jp/item/acbp-2510/) 定価(税抜) 530 円
 <img src="http://www.anextool.co.jp/files/ACBP-2510.jpg" width="160px">
 
+- [アネックス(ANEX) カラービット H2×150 ACHX-2015](https://www.anextool.co.jp/item/achx-2015/) 定価(税抜) 440 円
+<img src="https://www.anextool.co.jp/wp-content/uploads/ACHX-2015.jpg" width="160px">
+
 <h2 id="bit-tool-plus-minus">プラスマイナス</h2>
 
 - [アネックス(ANEX) カラービット +1×-5×65 ACPM-1065](http://www.anextool.co.jp/item/acpm-1065) 定価(税抜) 460 円
@@ -94,6 +97,7 @@ SUSTAINAを組み立て・保守するために必要な工具などを記載す
 - [エンジニア(ENGINEER) DH-25 六角ドライバー(対辺2.5×90)](https://www.nejisaurus.engineer.jp/product-page/dh-25-%E5%85%AD%E8%A7%92%E3%83%89%E3%83%A9%E3%82%A4%E3%83%90%E3%83%BC)
 <img src="https://user-images.githubusercontent.com/53966390/162079364-65669eee-62ec-4faa-8575-29789e081d2c.png" width="160px">
 
+<!--
 - [ベッセル(VESSEL) パワーグリップ ウルトラボールドライバー No.B-5400BP(対辺1.5×80)](https://vessel.co.jp/product/screwdriver/267565/)
 <img src="https://vessel.co.jp/userfiles/handtools/B5400BPH15.jpg" width="160px">
 
@@ -102,6 +106,13 @@ SUSTAINAを組み立て・保守するために必要な工具などを記載す
 
 - [ベッセル(VESSEL) パワーグリップ ウルトラボールドライバー No.B-5400BP(対辺2.5×80)](https://vessel.co.jp/product/screwdriver/267567/)
 <img src="https://vessel.co.jp/userfiles/handtools/B5400BPH25.jpg" width="160px">
+-->
+
+- [藤原産業 SK11 T型ボールポイントレンチ 2.5MM](http://www.fujiwarasangyo-markeweb2.com/DispDetail.do?volumeName=00017&itemID=t000100016997)
+<img src="http://180.42.73.61/volume/00017/imag/file44908/t010004490739.jpg" width="160px">
+
+- [藤原産業 SK11 T型ボールポイントレンチ 2MM](http://www.fujiwarasangyo-markeweb2.com/DispDetail.do?volumeName=00017&itemID=t000100016996)
+<img src="http://180.42.73.61/volume/00017/imag/file44908/t010004490736.jpg" width="160px">
 
 <h2 id="screwdriver-plzus-minus">プラスマイナス</h2>
 
@@ -160,6 +171,9 @@ SUSTAINAを組み立て・保守するために必要な工具などを記載す
 
 - [アネックス(ANEX) ステンレスピンセット　AAタイプ　先曲125mm](http://www.anextool.co.jp/item/126) 
 <img src="http://www.anextool.co.jp/files/126.jpg" width="160px">
+
+- [ENGINEER SS-10 基板コネクター抜き](https://www.nejisaurus.engineer.jp/product-page/ss-10-%E5%9F%BA%E6%9D%BF%E3%82%B3%E3%83%8D%E3%82%AF%E3%82%BF%E3%83%BC%E6%8A%9C%E3%81%8D-1) 
+<img src="https://m.media-amazon.com/images/I/51+Gf7JMgdL._AC_SX679_.jpg" width="160px">
 
 <h1 id="spanner">スパナ</h1>
 
