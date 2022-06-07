@@ -1,4 +1,4 @@
-<h1 id="mainboard-ver2.2">MainBoard ver2.3</h1>
+<h1 id="mainboard-ver2.2">MainBoard ver2.2</h1>
 
 Under construction...
 
