@@ -47,11 +47,11 @@ StartStopSwitch ver3.0に関する開発データは [SUSTAINA-OP/electronics/St
 
 - [brd_bottom.png](https://github.com/citbrains/SUSTAINA-OP/blob/master/electronics/StartStopSwitch_ver3_0/brd_bottom.png) : Eagle ボード上面イメージ
   
-  <img src="https://github.com/citbrains/SUSTAINA-OP/blob/master/electronics/StartStopSwitch_ver3_0/brd_top.png" width="320px">
+  <img src="https://github.com/citbrains/SUSTAINA-OP/blob/master/electronics/StartStopSwitch_ver3_0/brd_bottom.png" width="320px">
 
 - [brd_top.png](https://github.com/citbrains/SUSTAINA-OP/blob/master/electronics/StartStopSwitch_ver3_0/brd_top.png) : Eagle ボード底面イメージ
   
-  <img src="https://github.com/citbrains/SUSTAINA-OP/blob/master/electronics/StartStopSwitch_ver3_0/brd_bottom.png" width="320px">
+  <img src="https://github.com/citbrains/SUSTAINA-OP/blob/master/electronics/StartStopSwitch_ver3_0/brd_top.png" width="320px">
 
 - [sch.png](https://github.com/citbrains/SUSTAINA-OP/blob/master/electronics/StartStopSwitch_ver3_0/sch.png) : Eagle 回路図イメージ
   
