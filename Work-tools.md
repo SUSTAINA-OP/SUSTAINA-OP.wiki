@@ -186,6 +186,17 @@ SUSTAINAを組み立て・保守するために必要な工具などを記載す
 - [ENGINEER ミニスパナ 8.0×7.0mm TS-48](https://www.nejisaurus.engineer.jp/product-page/ts-48-%E3%83%9F%E3%83%8B%E3%82%B9%E3%83%91%E3%83%8A-1)
 <img src="https://m.media-amazon.com/images/I/51HeG93BfhL._AC_SX425_.jpg" width="160px">
 
+<h1 id="router">ルーター</h1>
+
+- [PROXXON ミニルーター MM100](https://kiso-proxxon.co.jp/publics/index/20/detail=1/b_id=99/r_id=4/)
+<img src="https://kiso-proxxon.co.jp/files/libs/1861/sw/201812261015069671.jpg" width="160px">
+
+- [PROXXON セーフティーカバー](https://kiso-proxxon.co.jp/publics/index/20/detail=1/b_id=138/r_id=46)
+<img src="https://kiso-proxxon.co.jp/files/libs/1884/sw/201812261421199805.jpg" width="160px">
+
+- [IMPRESS ミニダイヤモンドカッター 3枚セット 16・16・20mm](https://www.amazon.co.jp/gp/product/B01H3D48RM)
+<img src="https://m.media-amazon.com/images/I/61gQigfEpUL._AC_SX679_.jpg" width="160px">
+
 <h1 id="wire-stripper">ワイヤーストリッパー</h1>
 
 - [VESSEL ワイヤーストリッパー No.3500E-1(単線・より線用)](https://vessel.co.jp/product/stripper/141011/)
@@ -200,6 +211,12 @@ SUSTAINAを組み立て・保守するために必要な工具などを記載す
 
 - [HAKKO はんだごて FX-600](https://www.hakko.com/japan/products/hakko_fx600.html)
 <img src="https://m.media-amazon.com/images/I/51Olo38hQtL._AC_SX679_.jpg" width="160px">
+
+- [HAKKO キャップキット B5286](https://ec.hakko.com/products/detail/5964)
+<img src="https://ec.hakko.com/html/upload/save_image/0311120658_622abcd2249f5.jpg" width="160px">
+
+- [HAKKO こて先 T18-C1](https://ec.hakko.com/products/detail/4180)
+<img src="https://ec.hakko.com/html/upload/save_image/T18-C1_1.jpg" width="160px">
 
 - [リール巻鉛入りはんだ 精密プリント基板用はんだ 100g Φ0.8mm SE-06008](https://www.goot.jp/products/detail/se_06008)
 <img src="https://www.goot.jp/storage/images/products/1613356384EWrUXiO3TzPVawUrH7a4Iv_m.jpeg" width="160px">
