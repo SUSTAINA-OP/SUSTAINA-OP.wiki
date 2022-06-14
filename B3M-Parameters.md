@@ -117,7 +117,7 @@
     </tr>
 </table>
 
-## Reverse Mode
+<h1 id="reverse-mode">Reverse Mode</h1>
 
 下記のID:部位に対しては，B3M側で回転方向を反転させるために「Options and Status」->「Servo Option」->「**Reverse**」にチェックを入れROMに書き込み，Reverse Modeにする必要がある．
 
@@ -130,3 +130,9 @@
 - ID 16 : 左肩ピッチ軸
 
 <img src="https://user-images.githubusercontent.com/53966390/171974217-acacdf79-8be3-4fa7-b718-a21bf3b08619.png" width="320px">
+
+<h1 id="note">Note</h1>
+
+下記のパラメータ設定に関してはROM書き込み後，再起動しないと設定が反映されない．
+- Baudrate (通信速度)
+- PWM Frequency (PWM制御周波数)
