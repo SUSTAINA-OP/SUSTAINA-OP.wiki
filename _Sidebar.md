@@ -54,7 +54,8 @@
     <li><a href="https://github.com/citbrains/SUSTAINA-OP/wiki/B3M-ID-setting">B3M ID setting</a></il>
     <li>Selection of B3M to use</il>
     <li>B3M settings to use</il>
-
+    <li><a href="https://github.com/citbrains/SUSTAINA-OP/wiki/B3M-cables">B3M cables</a></il>
+    <li>How to fix Cables</il>
   </ul> 
   <li>Camera</il>
   <ul>
