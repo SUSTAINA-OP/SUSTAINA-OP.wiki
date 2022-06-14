@@ -10,6 +10,8 @@ Our goal is to create a robot that can think and play soccer just like a human.
 
 <h1>What is SUSTAINA-OP?</h1>
 
+<img src="https://user-images.githubusercontent.com/53966390/173467598-ce57871a-860d-40f5-87b3-807672e0a8a8.JPG" width="640px">
+
 SUSTAINA-OP is the 6th generation kid-sized autonomous mobile robot for RoboCup Humanoid Leadge developed at CIT Brains.
 
 This robot is the successor to GankenKun, the 5th generation robot being developed for RoBoCup 2022 starting in 2021.
