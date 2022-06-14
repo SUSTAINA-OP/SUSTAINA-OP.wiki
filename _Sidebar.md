@@ -1,6 +1,7 @@
 <h1>Overview</h1>
 <ul>
   <li><a href="https://github.com/citbrains/SUSTAINA-OP/wiki">Home</a></il>
+  <li><a href="https://github.com/citbrains/SUSTAINA-OP/wiki/Specifications-of-SUSTAINA-OP">Specifications of SUSTAINA-OP</a></il>
 </ul>
 
 <h1>Hardware</h1>
