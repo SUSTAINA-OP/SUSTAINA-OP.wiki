@@ -99,6 +99,6 @@
     <tr>
         <th>19</th>
         <td>首　ヨー軸</td>
-        <td>B3M-SC/SB-1040-A</td>
+        <td>B3M-SC-1040-A</td>
     </tr>
 </table>
