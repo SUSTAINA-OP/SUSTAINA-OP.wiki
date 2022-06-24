@@ -24,8 +24,10 @@
       <li><a href="https://github.com/citbrains/SUSTAINA-OP/wiki/StartStopSwitch">StartStopSwitch</a></il>
       <li><a href="https://github.com/citbrains/SUSTAINA-OP/wiki/Expansion-Board">Expansion Board</a></il>
     </ul>
-  
+
+  <li><a href="https://github.com/citbrains/SUSTAINA-OP/wiki/Battery">Battery</a></il>
   <li><a href="https://github.com/citbrains/SUSTAINA-OP/wiki/Work-tools">Work tools</a></il>
+  <li><a href="https://github.com/citbrains/SUSTAINA-OP/wiki/Work-machines">Work machines</a></il>
 
 </ul>
 
@@ -55,7 +57,7 @@
     <li>Selection of B3M to use</il>
     <li>B3M settings to use</il>
     <li><a href="https://github.com/citbrains/SUSTAINA-OP/wiki/B3M-cables">B3M cables</a></il>
-    <li>How to fix Cables</il>
+    <li><a href="https://github.com/citbrains/SUSTAINA-OP/wiki/How-to-fix-B3M-Cable">How to fix B3M Cable</a></il>
   </ul> 
   <li>Camera</il>
   <ul>
@@ -70,6 +72,8 @@
 
 <ul>
   <li><a href="https://github.com/citbrains/SUSTAINA-OP/wiki/Supplier">Supplier</a></il>
+  <li><a href="https://github.com/citbrains/SUSTAINA-OP/wiki/ReferencePaper">ReferencePaper</a></il>
+  <li><a href="https://github.com/citbrains/SUSTAINA-OP/wiki/ReferenceBook">ReferenceBook</a></il>
 </ul>
 
 <!-- 
