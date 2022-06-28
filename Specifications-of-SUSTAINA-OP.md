@@ -1,12 +1,14 @@
 <img src="https://user-images.githubusercontent.com/53966390/173468773-087d335d-acde-4b91-ac57-89775344e9ea.JPG" width="640px">
 
+<img src="https://user-images.githubusercontent.com/53966390/176229951-267a63f3-f493-46f7-978b-ae048b6b705a.png" width="640px">
+
 <h1 id="name">Name</h1>
 
 SUSTAINA-OP
 
 <h1 id="height">Height</h1>
 
-650 mm
+650.61 mm
 
 <h1 id="weight:">Weight</h1>
 
