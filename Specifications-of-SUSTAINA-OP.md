@@ -51,7 +51,7 @@ No data
 
 <h1 id="actuators">Actuators</h1>
 
-- [B3M-SC-1040-A](https://kondo-robot.com/product/03090) ([KONDO](https://kondo-robot.com/)) x 8 pcs
+- [B3M-SC-1040-A](https://kondo-robot.com/product/03090) ([KONDO](https://kondo-robot.com/)) x 9 pcs
   - Arm roll-axis
   - Arm pitch-axis
   - Elbow pitch-axis
