@@ -1,6 +1,30 @@
-<img src="https://user-images.githubusercontent.com/53966390/173468773-087d335d-acde-4b91-ac57-89775344e9ea.JPG" width="640px">
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/53966390/179649825-2e39dd2a-3ecc-4411-954d-acd4d6080c3b.png" width="640px">
+</P>
 
-<img src="https://user-images.githubusercontent.com/53966390/176229951-267a63f3-f493-46f7-978b-ae048b6b705a.png" width="640px">
+<p align="center">
+  SUSTAINA-OP Ver1.0
+</P>
+
+<p align="center">
+  Photographed on July 16th, 2022
+</P>
+
+<p align="center">
+  <img src="https://github.com/citbrains/SUSTAINA-OP/blob/master/image/Dimensions/Dimensions.png" height="320px">
+</P>
+
+<p align="center">
+  Dimensional drawing
+</P>
+
+<p align="center">
+  <img src="https://github.com/citbrains/SUSTAINA-OP/blob/master/image/Axis_arrangement_diagram/Axis_arrangement_diagram.png" height="320px">
+</P>
+
+<p align="center">
+  Axis Arrangement Diagram
+</P>
 
 <h1 id="name">Name</h1>
 
@@ -8,11 +32,11 @@ SUSTAINA-OP
 
 <h1 id="height">Height</h1>
 
-650.61 mm
+646.61 mm
 
 <h1 id="weight:">Weight</h1>
 
-5.03 kg
+5.18 kg
 
 <h1 id="walking-speed">Walking speed</h1>
 
@@ -27,14 +51,12 @@ No data
 
 <h1 id="actuators">Actuators</h1>
 
-- [B3M-SB-1040-A](https://kondo-robot.com/product/03072)/[B3M-SC-1040-A](https://kondo-robot.com/product/03090) ([KONDO](https://kondo-robot.com/)) x 1 pcs
-  - Neck yaw-axis
-
 - [B3M-SC-1040-A](https://kondo-robot.com/product/03090) ([KONDO](https://kondo-robot.com/)) x 8 pcs
   - Arm roll-axis
   - Arm pitch-axis
   - Elbow pitch-axis
   - Ankle rool-axis
+  - Neck yaw-axis
 
 - [B3M-SC-1170-A](https://kondo-robot.com/product/03092) ([KONDO](https://kondo-robot.com/)) x 10 pcs
   - Groin yaw-axis
