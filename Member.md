@@ -1,0 +1,28 @@
+<h1>Team</h1>
+
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/53966390/181201859-ba321bf0-274b-4727-95bd-41dab606b963.jpeg" width="640px">
+</P>
+
+<p align="center">
+ CIT Brains at the RoboCup2022 Thailand Bangkok
+</P>
+<p align="center">
+  Photographed on July 16th, 2022
+</P>
+
+<h1>Development members</h1>
+  <h2>
+    Masato Kubotera
+    <a href="https://github.com/MasatoKubotera"><img src="https://img.shields.io/github/followers/MasatoKubotera?label=&style=social"></a>
+    <a href="https://twitter.com/CreateRoboCup"><img src="https://img.shields.io/twitter/follow/CreateRoboCup?label=&style=social"></a>
+  </h2>
+
+  <ul>
+    <li>Hardware design, Project management</li>
+    <li>Member since 2019</li>
+  </ul>
+
+  <img src="https://user-images.githubusercontent.com/53966390/181204424-4d7bc7fb-c107-4779-be09-0b9bf1bb0880.jpeg" width="320px">
+
+<h1>Additional Members</h1>
