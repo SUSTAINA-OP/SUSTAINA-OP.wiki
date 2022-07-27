@@ -11,14 +11,33 @@
   <li><h2>Mechanism</h2></il>
     <ul>
       <li><a href="https://github.com/citbrains/SUSTAINA-OP/wiki/Material">Material</a></il>
-      <li><a href="https://github.com/citbrains/SUSTAINA-OP/wiki/Screw">Screw</a></il>
-      <li><a href="https://github.com/citbrains/SUSTAINA-OP/wiki/Insert-nut">Insert nut</a></il>
+      <li>Cutting using CNC
         <ul>
-          <li><a href="https://github.com/citbrains/SUSTAINA-OP/wiki/IRU-S-Series-Processing-Method">IRU-S Series Processing Method</a></il>
+          <li><a href=""></a></il>
         </ul>
-      <li><a href="https://github.com/citbrains/SUSTAINA-OP/wiki/LOCTITE">LOCTITE</a></il>
-      <li><a href="https://github.com/citbrains/SUSTAINA-OP/wiki/Team-markers">Team markers</a></il>
-      <li><a href="https://github.com/citbrains/SUSTAINA-OP/wiki/TPU-Bumpers">TPU Bumpers</a></il>
+      </il>
+      <li>3D Print
+        <ul>
+          <li><a href="https://github.com/citbrains/SUSTAINA-OP/wiki/3D-Printer-Parts">3D Printer Parts</a></il>
+          <li><a href="https://github.com/citbrains/SUSTAINA-OP/wiki/Environment-for-3D-print-parts-fabrication">Environment for 3D print parts fabrication</a></il>
+        </ul>
+      </il>
+      <li>Laser cutter
+        <ul>
+          <li><a href="https://github.com/citbrains/SUSTAINA-OP/wiki/Team-markers">Team markers</a></il>
+        </ul>
+      </il>
+      <li>Ready made
+        <ul>
+          <li><a href="https://github.com/citbrains/SUSTAINA-OP/wiki/Insert-nut">Insert nut</a>
+            <ul>
+              <li><a href="https://github.com/citbrains/SUSTAINA-OP/wiki/IRU-S-Series-Processing-Method">IRU-S Series Processing Method</a></il>
+            </ul>
+          </il>
+          <li><a href="https://github.com/citbrains/SUSTAINA-OP/wiki/Screw">Screw</a></il>
+          <li><a href="https://github.com/citbrains/SUSTAINA-OP/wiki/LOCTITE">LOCTITE</a></il>
+        </ul>
+      </il>
     </ul>
 
   <li><h2>Electric</h2></il>
