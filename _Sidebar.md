@@ -62,6 +62,10 @@
   <ul>
     <li><a href="https://github.com/citbrains/SUSTAINA-OP/wiki/Packaging-with-Pack-and-Go">Packaging with Pack and Go</a></il>
   </ul>
+  <li>EAGLE</il>
+  <ul>
+    <li><a href="https://github.com/citbrains/SUSTAINA-OP/wiki/How-to-install-Autodesk-EAGLE">How to install Autodesk EAGLE</a></il>
+  </ul>
 </ul>
 
 
