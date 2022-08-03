@@ -5,6 +5,7 @@
   <li><a href="https://github.com/citbrains/SUSTAINA-OP/wiki/Overview-of-SUSTAINA-OP">Overview of SUSTAINA-OP</a></il>
   <li><a href="https://github.com/citbrains/SUSTAINA-OP/wiki/Specifications-of-SUSTAINA-OP">Specifications of SUSTAINA-OP</a></il>
   <li><a href="https://citbrains.github.io/SUSTAINA-OP/autodesk_viewer.html">3D Model Viewer</a></il>
+  <li><a href="https://citbrains.github.io/SUSTAINA-OP/media_exposure.html">Media exposure</a></il>
 </ul>
 
 <h1>Hardware</h1>
