@@ -41,29 +41,29 @@ Windows，Linux，MacのOSでサポートされています．
     <img src="https://user-images.githubusercontent.com/53966390/182587377-04b101a1-2ef4-4a44-98ef-8263b1ffaefe.png" width="320px">
   </li>
   <li>
-    インストール先を選択<b></b><br><br>
+    <b>インストール先を選択</b><b></b><br><br>
     変更がなければそのままで構わないが，変更するのであれば「Browse...」をクリックしてインストール先を選択．<br>
     「Next」をクリックして次に進む．<br>
     <img src="https://user-images.githubusercontent.com/53966390/182587460-593be6e3-d230-4939-8ed4-e192ba278d02.png" width="320px">
   </li>
   <li>
-    デスクトップアイコンの作成<br><br>
+    <b>デスクトップアイコンの作成</b><br><br>
     デスクトップアイコンを作成する場合には，チェックを付けてください．<br>
     「Next」をクリックして次に進む．<br>
     <img src="https://user-images.githubusercontent.com/53966390/182587542-9fa70f93-7935-4f0b-b24d-65c1ed647213.png" width="320px">
   </li>
   <li>
-    インストール開始<br><br>
+    <b>インストール開始</b><br><br>
     「Install」をクリックしてインストールを開始してください．<br>
     <img src="https://user-images.githubusercontent.com/53966390/182587583-06576a33-9c75-4133-b11d-b7d8170aa959.png" width="320px">
   </li>
   <li>
-    インストール完了- 起動<br><br>
+    <b>インストール完了- 起動</b><br><br>
     「Launch（開始）」のチェックボックスを外さずに「Finish」をクリックし，インストールを完了させてる．<br>
     <img src="https://user-images.githubusercontent.com/53966390/182587690-cb091742-6b45-4171-8f7e-12186a16d148.png" width="320px">
   </li>
   <li>
-    サインイン<br><br>
+    <b>サインイン</b><br><br>
     電子メールを記載してサインイン．<br>
     学生，教員の方以外でautodeskアカウントを保有していなければ「アカウント作成」をクリックして作成．<br>
     学生，教員の方であれば，1年間無償で教育機関限定ライセンスが利用できます．<br>
@@ -73,13 +73,13 @@ Windows，Linux，MacのOSでサポートされています．
     <img src="https://user-images.githubusercontent.com/53966390/182587858-65768a30-4296-4319-b2a0-f793098cf89a.png" width="320px">
   </li>
   <li>
-    ソフトウェア起動<br><br>
+    <b>ソフトウェア起動</b><br><br>
     サインインすると，アプリケーションが起動します．<br>
     教育機関限定ライセンスを利用していると，ウィンドウ上部に「education」と表記されます．<br>
     <img src="https://user-images.githubusercontent.com/53966390/182587961-47520847-e84a-4ec8-a51c-81e852ff7d6e.png" width="320px">
   </li>
   <li>
-    フォルダの確認<br><br>
+    <b>フォルダの確認</b><br><br>
     最後に，EAGLEを用いた開発に必要なファイルがドキュメント階層にあることを確認してください．<br>
     ドキュメントに<code>EAGLE</code>フォルダ，内部に<code>cam</code>フォルダや<code>design blocks</code>フォルダなどがあれば大丈夫です．<br>
     <img src="https://user-images.githubusercontent.com/53966390/182588020-92d98250-0898-4c82-a5af-36aba6ac5367.png" width="320px">
