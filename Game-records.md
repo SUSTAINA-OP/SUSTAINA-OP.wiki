@@ -17,16 +17,19 @@
   <DD>
     <ul>
       <li>
-        <a href="https://youtu.be/zXyxvgWSAdQ">First Half</a> from CIT Brains Youtube</a>
+        <a href="https://youtu.be/zXyxvgWSAdQ">First Half(Tracking)</a> from CIT Brains YouTube</a>
       </li>
       <li>
-        <a href="https://youtu.be/qpwI2PoAckY">Second Half</a> from CIT Brains Youtube</a>
+        <a href="https://youtu.be/qpwI2PoAckY">Second Half(Tracking)</a> from CIT Brains YouTube</a>
       </li>
       <li>
-        <a href="https://www.twitch.tv/videos/1546147785">First Half</a> from RoboCupHumanoidFieldA Twitch</a>
+        <a href="https://youtu.be/qpwI2PoAckY">Second Half(Tracking)</a> from CIT Brains YouTube</a>
       </li>
       <li>
-        <a href="https://www.twitch.tv/videos/1546146403">Second Half</a> from RoboCupHumanoidFieldA Twitch</a>
+        <a href="https://www.twitch.tv/videos/1546147785">First Half(Tracking)</a> from RoboCupHumanoidFieldA Twitch</a>
+      </li>
+      <li>
+        <a href="https://www.twitch.tv/videos/1546146403">Second Half(Tracking)</a> from RoboCupHumanoidFieldA Twitch</a>
       </li>
     </ul>
 </DL>
@@ -49,7 +52,7 @@
   <DD>
     <ul>
       <li>
-        <a href="https://youtu.be/W-StTnze9yg">Full</a> from CIT Brains Youtube</a>
+        <a href="https://youtu.be/W-StTnze9yg">Full</a> from CIT Brains YouTube</a>
       </li>
     </ul>
 </DL>
@@ -72,7 +75,7 @@
   <DD>
     <ul>
       <li>
-        <a href="https://youtu.be/rWoX6elPIXo">Full</a> from CIT Brains Youtube</a>
+        <a href="https://youtu.be/rWoX6elPIXo">Full</a> from CIT Brains YouTube</a>
       </li>
     </ul>
 </DL>
@@ -95,7 +98,7 @@
   <DD>
     <ul>
       <li>
-        <a href="https://youtu.be/4M4pekzA2f8">Full</a> from CIT Brains Youtube</a>
+        <a href="https://youtu.be/4M4pekzA2f8">Full</a> from CIT Brains YouTube</a>
       </li>
     </ul>
 </DL>
@@ -116,7 +119,7 @@
   <DD>
     <ul>
       <li>
-        <a href="https://youtu.be/ymdUSvSSG6Q">Full</a> from CIT Brains Youtube</a>
+        <a href="https://youtu.be/ymdUSvSSG6Q">Full</a> from CIT Brains YouTube</a>
       </li>
     </ul>
 </DL>
@@ -139,7 +142,7 @@
   <DD>
     <ul>
       <li>
-        <a href="https://youtu.be/fDCgVHy5wzI">Full</a> from CIT Brains Youtube</a>
+        <a href="https://youtu.be/fDCgVHy5wzI">Full</a> from CIT Brains YouTube</a>
       </li>
     </ul>
 </DL>
@@ -159,7 +162,7 @@
   <DT><b>Video</b> 
     <ul>
       <li>
-        <a href="https://youtu.be/On6nRe_FzvU">Full</a> from CIT Brains Youtube</a>
+        <a href="https://youtu.be/On6nRe_FzvU">Full</a> from CIT Brains YouTube</a>
       </li>
     </ul>
 </DL>
@@ -180,7 +183,7 @@
   <DD>
     <ul>
       <li>
-        <a href="https://youtu.be/9JitjvQ4tkc">Full</a> from CIT Brains Youtube</a>
+        <a href="https://youtu.be/9JitjvQ4tkc">Full</a> from CIT Brains YouTube</a>
       </li>
     </ul>
 </DL>
@@ -200,7 +203,26 @@
   <DD>
     <ul>
       <li>
-        <a href="https://youtu.be/6bG2VVOt-b8">Full</a> from CIT Brains Youtube</a>
+        <a href="https://youtu.be/6bG2VVOt-b8">Full</a> from CIT Brains YouTube</a>
+      </li>
+    </ul>
+</DL>
+
+<h2>Technical Challenge</h2>
+
+<img src="https://user-images.githubusercontent.com/53966390/183126533-ebdb69f3-6a90-469f-a657-179e71676a9c.png" width="320px">
+<img src="https://user-images.githubusercontent.com/53966390/183126531-569fdf8a-9e43-4c9f-89d8-1330ea924a87.png" width="320px">
+<img src="https://user-images.githubusercontent.com/53966390/183126524-4f0826ea-a8f7-4a30-8d7d-0647406afee5.png" width="320px">
+
+<DL>
+  <DT><b>Video</b> 
+  <DD>
+    <ul>
+      <li>
+        <a href="https://youtu.be/SXrhaXbwQ_k">Full(Tracking)</a> from CIT Brains YouTube</a>
+      </li>
+      <li>
+        <a href="https://youtu.be/7VOAjpjsyLE">Full(Fixed point)</a> from CIT Brains YouTube</a>
       </li>
     </ul>
 </DL>
