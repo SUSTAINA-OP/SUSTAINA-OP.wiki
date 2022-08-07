@@ -48,7 +48,7 @@ Information on the RoboCup 2022 Humanoid League can be found here : https://huma
         Best Humanoid
       </th>
       <th>
-        Note
+        Category
       </th>
       <th>
         Details
@@ -73,7 +73,7 @@ Information on the RoboCup 2022 Humanoid League can be found here : https://huma
         2nd
       </td>
       <td>
-        KidSizeTeam
+        Kid
       </td>
       <td>
         <a href="https://humanoid.robocup.org/hl-2022/results/">Results</a>
@@ -87,16 +87,16 @@ Information on the RoboCup 2022 Humanoid League can be found here : https://huma
         4th
       </td>
       <td>
-        Not implemented
+        Not impl
       </td>
       <td>
-        Not implemented
+        Not impl
       </td>
       <td>
         2nd
       </td>
       <td>
-        KidSizeTeam
+        Kid
       </td>
       <td>
         <a href="https://humanoid.robocup.org/rc2021/">Results</a>
@@ -107,16 +107,16 @@ Information on the RoboCup 2022 Humanoid League can be found here : https://huma
         2020
       </th>
       <td>
-        Not implemented
+        Not impl
       </td>
       <td>
-        Not implemented
+        Not impl
       </td>
       <td>
-        Not implemented
+        Not impl
       </td>
       <td>
-        Not implemented
+        Not impl
       </td>
       <td>
       </td>
@@ -140,7 +140,7 @@ Information on the RoboCup 2022 Humanoid League can be found here : https://huma
         -
       </td>
       <td>
-        KidSizeTeam
+        Kid
       </td>
       <td>
         <a href="https://humanoid.robocup.org/hl-2019/results/">Results</a>
@@ -163,7 +163,7 @@ Information on the RoboCup 2022 Humanoid League can be found here : https://huma
         -
       </td>
       <td>
-        KidSizeTeam
+        Kid
       </td>
       <td>
         <a href="https://humanoid.robocup.org/hl-2018/results/">Results</a>
@@ -186,7 +186,7 @@ Information on the RoboCup 2022 Humanoid League can be found here : https://huma
         -
       </td>
       <td>
-        KidSizeTeam
+        Kid
       </td>
       <td>
         <a href="https://humanoid.robocup.org/hl-2017/results/">Results</a>
@@ -200,7 +200,7 @@ Information on the RoboCup 2022 Humanoid League can be found here : https://huma
         3rd
       </td>
       <td>
-        Not implemented
+        Not impl
       </td>
       <td>
         1st
@@ -209,7 +209,7 @@ Information on the RoboCup 2022 Humanoid League can be found here : https://huma
         2nd
       </td>
       <td>
-        KidSizeTeam
+        Kid
       </td>
       <td>
         <a href="https://humanoid.robocup.org/hl-2016/results/">Results</a>
@@ -223,7 +223,7 @@ Information on the RoboCup 2022 Humanoid League can be found here : https://huma
         1st/4th
       </td>
       <td>
-        Not implemented
+        Not impl
       </td>
       <td>
         1st/4th
@@ -232,7 +232,7 @@ Information on the RoboCup 2022 Humanoid League can be found here : https://huma
         2nd/-
       </td>
       <td>
-        KidSizeTeam/AdultSizeTeam
+        Kid/Adult
       </td>
       <td>
         <a href="https://humanoid.robocup.org/hl-2015/results/">Results</a>
@@ -246,16 +246,16 @@ Information on the RoboCup 2022 Humanoid League can be found here : https://huma
         1st/-
       </td>
       <td>
-        Not implemented
+        Not impl
       </td>
       <td>
         1st/-
       </td>
       <td>
-        Not implemented
+        Not impl
       </td>
       <td>
-        KidSizeTeam/TeenSizeTeam
+        Kid/Teen
       </td>
       <td>
         <a href="https://humanoid.robocup.org/hl-2014/results/">Results</a>
@@ -269,16 +269,16 @@ Information on the RoboCup 2022 Humanoid League can be found here : https://huma
         4th/2nd
       </td>
       <td>
-        Not implemented
+        Not impl
       </td>
       <td>
         1st/2nd
       </td>
       <td>
-        Not implemented
+        Not impl
       </td>
       <td>
-        KidSizeTeam/TeenSizeTeam
+        Kid/Teen
       </td>
       <td>
         <a href="https://humanoid.robocup.org/hl-2013/results/">Results</a>
@@ -292,16 +292,16 @@ Information on the RoboCup 2022 Humanoid League can be found here : https://huma
         2nd/2nd
       </td>
       <td>
-        Not implemented
+        Not impl
       </td>
       <td>
         1st/3rd
       </td>
       <td>
-        Not implemented
+        Not impl
       </td>
       <td>
-        KidSizeTeam/TeenSizeTeam
+        Kid/Teen
       </td>
       <td>
         <a href="https://humanoid.robocup.org/hl-2012/results/">Results</a>
@@ -315,7 +315,7 @@ Information on the RoboCup 2022 Humanoid League can be found here : https://huma
         2nd
       </td>
       <td>
-        Not implemented
+        Not impl
       </td>
       <td>
         3rd
@@ -324,7 +324,7 @@ Information on the RoboCup 2022 Humanoid League can be found here : https://huma
         -
       </td>
       <td>
-        KidSizeTeam
+        Kid
       </td>
       <td>
         <a href="https://humanoid.robocup.org/hl-2011/results/">Results</a>
@@ -338,16 +338,16 @@ Information on the RoboCup 2022 Humanoid League can be found here : https://huma
         3rd/2nd
       </td>
       <td>
-        Not implemented
+        Not impl
       </td>
       <td>
-        3rd/Not implemented
+        3rd/Not impl
       </td>
       <td>
-        Not implemented
+        Not impl
       </td>
       <td>
-        KidSizeTeam/TeenSizeTeam
+        Kid/Teen
       </td>
       <td>
         <a href="https://humanoid.robocup.org/hl-2010/results/">Results</a>
@@ -361,16 +361,16 @@ Information on the RoboCup 2022 Humanoid League can be found here : https://huma
         3rd/2nd
       </td>
       <td>
-        Not implemented
+        Not impl
       </td>
       <td>
         4th/2nd
       </td>
       <td>
-        3rd(TeenSizeTeam)
+        3rd(Teen)
       </td>
       <td>
-        KidSizeTeam/TeenSizeTeam
+        Kid/Teen
       </td>
       <td>
         <a href="https://humanoid.robocup.org/hl-2009/results/">Results</a>
@@ -384,7 +384,7 @@ Information on the RoboCup 2022 Humanoid League can be found here : https://huma
         3rd
       </td>
       <td>
-        Not implemented
+        Not impl
       </td>
       <td>
         3rd
@@ -393,7 +393,7 @@ Information on the RoboCup 2022 Humanoid League can be found here : https://huma
         -
       </td>
       <td>
-        KidSizeTeam
+        Kid
       </td>
       <td>
         <a href="https://humanoid.robocup.org/hl-2008/results/">Results</a>
@@ -407,16 +407,16 @@ Information on the RoboCup 2022 Humanoid League can be found here : https://huma
         -
       </td>
       <td>
-        Not implemented
+        Not impl
       </td>
       <td>
         2nd
       </td>
       <td>
-        Not implemented
+        Not impl
       </td>
       <td>
-        KidSizeTeam(CitBrains+Hajime)
+        Kid(CitBrains+Hajime)
       </td>
       <td>
         <a href="https://humanoid.robocup.org/hl-2007/results/">Results</a>
@@ -424,3 +424,5 @@ Information on the RoboCup 2022 Humanoid League can be found here : https://huma
     </tr>
   </tbody>
 </table>
+
+<p>* Not impl = Not implemented</p>
