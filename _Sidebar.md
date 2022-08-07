@@ -10,6 +10,7 @@
     <ul>
       <li><a href="https://github.com/citbrains/SUSTAINA-OP/wiki/Result-of-RoboCup">Result of RoboCup</a></il>
     </ul>
+  <li><a href="https://github.com/citbrains/SUSTAINA-OP/wiki/Supporters-&-Sponsors">Supporters & Sponsors</a></il>
 </ul>
 
 <h1>Hardware</h1>
