@@ -36,7 +36,7 @@ Information on the RoboCup 2022 Humanoid League can be found here : https://huma
         Year
       </th>
       <th>
-        4 vs. 4
+        Soccer Game
       </th>
       <th>
         Drop-In
@@ -151,7 +151,7 @@ Information on the RoboCup 2022 Humanoid League can be found here : https://huma
         2018
       </th>
       <td>
-        Best 8
+        Best8
       </td>
       <td>
         9th
@@ -381,19 +381,19 @@ Information on the RoboCup 2022 Humanoid League can be found here : https://huma
         2008
       </th>
       <td>
-        3rd
+        3rd/Best8
       </td>
       <td>
         Not impl
       </td>
       <td>
-        3rd
+        3rd/3rd
       </td>
       <td>
         -
       </td>
       <td>
-        Kid
+        Kid/Teen
       </td>
       <td>
         <a href="https://humanoid.robocup.org/hl-2008/results/">Results</a>
