@@ -7,6 +7,9 @@
   <li><a href="https://citbrains.github.io/SUSTAINA-OP/autodesk_viewer.html">3D Model Viewer</a></il>
   <li><a href="https://citbrains.github.io/SUSTAINA-OP/media_exposure.html">Media exposure</a></il>
   <li><a href="https://github.com/citbrains/SUSTAINA-OP/wiki/Game-records">Game records</a></il>
+    <ul>
+      <li><a href="https://github.com/citbrains/SUSTAINA-OP/wiki/Result-of-RoboCup">Result of RoboCup</a></il>
+    </ul>
 </ul>
 
 <h1>Hardware</h1>
