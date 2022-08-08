@@ -48,6 +48,8 @@ https://jp.misumi-ec.com/special/alumiframe/frames/pr/
 
 https://www.autodesk.co.jp/products/eagle/overview
 
+<a href="https://github.com/citbrains/SUSTAINA-OP/wiki/How-to-install-Autodesk-EAGLE">How to install Autodesk EAGLE</a>
+
 <h2 id="gerber-viewer">Gerber viewer</h2>
 
 https://sourceforge.net/projects/gerbv/
