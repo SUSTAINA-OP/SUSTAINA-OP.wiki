@@ -58,6 +58,7 @@
   <li><a href="https://github.com/citbrains/SUSTAINA-OP/wiki/Battery">Battery</a></il>
   <li><a href="https://github.com/citbrains/SUSTAINA-OP/wiki/Work-tools">Work tools</a></il>
   <li><a href="https://github.com/citbrains/SUSTAINA-OP/wiki/Work-machines">Work machines</a></il>
+  <li><a href="https://github.com/citbrains/SUSTAINA-OP/wiki/Support-Stand">Support Stand</a></il>
 
 </ul>
 
