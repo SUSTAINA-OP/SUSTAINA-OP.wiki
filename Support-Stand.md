@@ -12,7 +12,7 @@ To keep the robot in the correct posture, a storage platform is inserted between
 
 The vault design data is located in the SUSTAINA-OP repository.
 
-<code>$ [SUSTAINA-OP](https://github.com/citbrains/SUSTAINA-OP)/[OptionParts](https://github.com/citbrains/SUSTAINA-OP/tree/master/OptionParts)/[StorageStand](https://github.com/citbrains/SUSTAINA-OP/tree/master/OptionParts/StorageStand)/</code>
+Storage stand data hierarchy : <code>$ [SUSTAINA-OP](https://github.com/citbrains/SUSTAINA-OP)/[OptionParts](https://github.com/citbrains/SUSTAINA-OP/tree/master/OptionParts)/[StorageStand](https://github.com/citbrains/SUSTAINA-OP/tree/master/OptionParts/StorageStand)/</code>
 
 The storage stand is designed using MISUMI FRAMES aluminum frame cabinet design software.
 
