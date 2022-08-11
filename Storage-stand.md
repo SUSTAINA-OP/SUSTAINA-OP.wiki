@@ -1,12 +1,12 @@
 <h1>What is Support Stand?</h1>
 
-This is a support platform to hold a robot like SUSTAINA-OP in an appropriate posture.
+This is a storage stand to hold a robot like SUSTAINA-OP in an appropriate posture.
 
 The correct storage posture is one in which there is no load on the leg frames.
 
 The storage stand is made of MISUMI's aluminum frame and stores the robot in the proper position.
 
-To keep the robot in the correct posture, a storage platform is inserted between the legs and a flat, solid frame between the legs, where it is supported.
+To keep the robot in the correct posture, a storage stand is inserted between the legs and a flat, solid frame between the legs, where it is storeged.
 
 <h1>Design data</h1>
 
