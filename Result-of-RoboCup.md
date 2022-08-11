@@ -11,17 +11,253 @@ Information on the RoboCup 2022 Humanoid League can be found here : https://huma
 2nd Rhoban Football Club<br>
 3rd Ichiro ITS
 
+Total goals: 55 goals - 1 loss
+
+<details>
+    <summary>Details</summary>
+    <ul>
+      <li>Round Robin Group A</li>
+        <ul>
+          <li>12:0 CIT Brains vs UTRA (14/07 – 09:00 AM)</li>
+          <li>12:0 CIT Brains vs Team-KMUTT (14/07 – 11:00 AM)</li>
+        </ul>
+      <li>Quarter Final</li>
+        <ul>
+          <li>12:0 CIT Brains vs NUbots (15/07 – 09:00 AM)</li>
+        </ul>
+      <li>Semi Final</li>
+        <ul>
+          <li>16:0 CIT Brains vs Ichiro ITS (15/07 – 03:00 PM)</li>
+        </ul>
+      <li>Final</li>
+        <ul>
+          <li>3:1 CIT Brains vs Rhoban Football Club (16/07 – 12:00 PM)</li>
+        </ul>
+    </ul>
+</details>
+
+
 <h2>Drop-In games for KidSize</h2>
 
 <b>1st CIT Brinas</b><br>
 2nd Rhoban Football Club<br>
 3rd RO:BIT
 
+<details>
+    <summary>Details</summary>
+<table>
+  <tbody>
+    <tr>
+      <th>Rank</th>
+      <th>Team</th>
+      <th>G 1</th>
+      <th>G 2</th>
+      <th>G 3</th>
+      <th>G 4</th>
+      <th>G 5</th>
+      <th>G 6</th>
+      <th>Total</th>
+      <th>AVG</th>
+    </tr>
+    <tr>
+      <td>1</td>
+      <td>CIT Brains </td>
+      <td>7</td>
+      <td>9*</td>
+      <td>—</td>
+      <td>8</td>
+      <td>—</td>
+      <td>9</td>
+      <td>33</td>
+      <td>8.25</td>
+    </tr>
+    <tr>
+      <td>2</td>
+      <td>Rhoban Football Club</td>
+      <td>1</td>
+      <td>5</td>
+      <td>—</td>
+      <td>-1</td>
+      <td>—</td>
+      <td>-3</td>
+      <td>2</td>
+      <td>0.5</td>
+    </tr>
+    <tr>
+      <td>3</td>
+      <td>RO:BIT </td>
+      <td>—</td>
+      <td>-7</td>
+      <td>-1</td>
+      <td>1</td>
+      <td>4</td>
+      <td>—</td>
+      <td>-3</td>
+      <td>-0.75</td>
+    </tr>
+    <tr>
+      <td>4</td>
+      <td>Ichiro ITS </td>
+      <td>—</td>
+      <td>-6</td>
+      <td>2</td>
+      <td>-4</td>
+      <td>—</td>
+      <td>4</td>
+      <td>-4</td>
+      <td>-1</td>
+    </tr>
+    <tr>
+      <td>5</td>
+      <td>UTRA Robosoccer</td>
+      <td>—</td>
+      <td>-1**</td>
+      <td>0</td>
+      <td>-4</td>
+      <td>-2</td>
+      <td>—</td>
+      <td>-7</td>
+      <td>-1.75</td>
+    </tr>
+    <tr>
+      <td>6</td>
+      <td>Bold Hearts</td>
+      <td>-3</td>
+      <td>—</td>
+      <td>0</td>
+      <td>—</td>
+      <td>0</td>
+      <td>-5</td>
+      <td>-8</td>
+      <td>-2</td>
+    </tr>
+    <tr>
+      <td>7</td>
+      <td>ITAndroids</td>
+      <td>-5</td>
+      <td>—</td>
+      <td>0</td>
+      <td>0</td>
+      <td>—</td>
+      <td>-4</td>
+      <td>-9</td>
+      <td>-2.25</td>
+    </tr>
+    <tr>
+      <td>8</td>
+      <td>RoboFEI </td>
+      <td>-3</td>
+      <td>—</td>
+      <td>-1</td>
+      <td>-5</td>
+      <td>0</td>
+      <td>—</td>
+      <td>-9</td>
+      <td>-2.25</td>
+    </tr>
+    <tr>
+      <td>9</td>
+      <td>Team-KMUTT</td>
+      <td>-5</td>
+      <td>—</td>
+      <td>-1</td>
+      <td>—</td>
+      <td>-2</td>
+      <td>-1</td>
+      <td>-9</td>
+      <td>-2.25</td>
+    </tr>
+    <tr>
+      <td>10</td>
+      <td>Hamburg Bit-Bots</td>
+      <td>-3</td>
+      <td>-7</td>
+      <td>—</td>
+      <td>-2</td>
+      <td>-2</td>
+      <td>—</td>
+      <td>-14</td>
+      <td>-3.5</td>
+    </tr>
+    <tr>
+      <td>11</td>
+      <td>NUbots</td>
+      <td>-5</td>
+      <td>NS</td>
+      <td>—</td>
+      <td>—</td>
+      <td>-5</td>
+      <td>-5</td>
+      <td>-15</td>
+      <td>-5</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>* Average of 8 and 10 points<br>** Average of -1 and -1 points<br>NS = No-Show</p>
+
+</details>
+
+
 <h2>Technical Challenges for KidSize</h2>
 
 1st Rhoban Football Club<br>
 2nd RO:BIT<br>
 <b>3rd CIT Brinas</b>
+
+<details>
+    <summary>Details</summary>
+<table>
+  <tbody>
+    <tr>
+      <th>Rank</th>
+      <th>Team</th>
+      <th>Points</th>
+      <th>Collab.<br>Localization</th>
+      <th>Goal Kick</th>
+      <th>ParKour</th>
+      <th>High Kick</th>
+    </tr>
+    <tr>
+      <td>1</td>
+      <td>Rhoban</td>
+      <td>27</td>
+      <td>10</td>
+      <td>10</td>
+      <td>0</td>
+      <td>7</td>
+    </tr>
+    <tr>
+      <td>2</td>
+      <td>RO:BIT</td>
+      <td>20</td>
+      <td>0</td>
+      <td>0</td>
+      <td>10</td>
+      <td>10</td>
+    </tr>
+    <tr>
+      <td>3</td>
+      <td>CIT Brains</td>
+      <td>13</td>
+      <td>0</td>
+      <td>5</td>
+      <td>7</td>
+      <td>0</td>
+    </tr>
+    <tr>
+      <td>4</td>
+      <td>Ichiro ITS</td>
+      <td>7</td>
+      <td>0</td>
+      <td>7</td>
+      <td>0</td>
+      <td>0</td>
+    </tr>
+  </tbody>
+</table>
+</details>
+
 
 <h2>Best Humanoid Award</h2>
 
@@ -96,7 +332,7 @@ Information on the RoboCup 2022 Humanoid League can be found here : https://huma
         2nd
       </td>
       <td>
-        Kid
+        Kid Adult Mixed Virtual Competition
       </td>
       <td>
         <a href="https://humanoid.robocup.org/rc2021/">Results</a>
@@ -106,21 +342,8 @@ Information on the RoboCup 2022 Humanoid League can be found here : https://huma
       <th>
         2020
       </th>
-      <td>
-        Not impl
-      </td>
-      <td>
-        Not impl
-      </td>
-      <td>
-        Not impl
-      </td>
-      <td>
-        Not impl
-      </td>
-      <td>
-      </td>
-      <td>
+      <td colspan="6">
+        RoboCup 2019 canceled due to COVID-19
       </td>
     </tr>
     <tr>
