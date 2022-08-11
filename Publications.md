@@ -1,0 +1,17 @@
+<h1>Chiba Institute of Technology Open Campus</h1>
+
+Publication Date : July 31, 2022
+
+<h2>Team Pamphlet(Japanese)</h2>
+<a href="https://github.com/citbrains/SUSTAINA-OP/files/9309405/220731_Team.Pamphlet.pdf">PDF file</a><br>
+<img src="https://user-images.githubusercontent.com/53966390/184156019-9b5f116f-0ad9-4fac-984c-0e90b1f27c66.png" height="160px">
+
+<h2>Hardware Pamphlet(Japanese)</h2>
+<a href="https://github.com/citbrains/SUSTAINA-OP/files/9309406/220731_Hardware.Pamphlet.pdf">PDF file</a><br>
+<img src="https://user-images.githubusercontent.com/53966390/184155987-ade1f392-5c08-4875-8510-cb1d5dd16e53.png" height="160px">
+<img src="https://user-images.githubusercontent.com/53966390/184155978-273fb39d-4d50-44d0-a5af-fec4c8881361.png" height="160px">
+
+<h2>Software Pamphlet(Japanese)</h2>
+<a href="https://github.com/citbrains/SUSTAINA-OP/files/9309495/220731_Software.Pamphlet.pdf">PDF file</a><br>
+<img src="https://user-images.githubusercontent.com/53966390/184156001-401f88f0-fbe9-43f1-8f28-946ab45ad0b2.png" height="160px">
+<img src="https://user-images.githubusercontent.com/53966390/184156007-36a9c301-4add-48f5-9e26-bdd72513108b.png" height="160px">
