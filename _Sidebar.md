@@ -22,6 +22,7 @@
       <li><a href="https://www.youtube.com/c/CITBrains">YouTube channel</a></li>
       <li><a href="https://github.com/citbrains/SUSTAINA-OP/wiki/Supporters-&-Sponsors">Supporters & Sponsors</a></il>
       <li><a href="https://citbrains.github.io/SUSTAINA-OP/media_exposure.html">Media exposure</a></il>
+      <li><a href="https://github.com/citbrains/SUSTAINA-OP/wiki/Publications">Publications</a></il>
     </ul>
   </il>
 </ul>
