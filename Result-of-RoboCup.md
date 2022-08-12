@@ -11,6 +11,7 @@ Information on the RoboCup 2022 Humanoid League can be found here : https://huma
 2nd Rhoban Football Club<br>
 3rd Ichiro ITS
 
+5 wins ‒ 0 loss<br>
 Total goals: 55 goals - 1 loss
 
 <details>
@@ -42,6 +43,9 @@ Total goals: 55 goals - 1 loss
 <b>1st CIT Brinas</b><br>
 2nd Rhoban Football Club<br>
 3rd RO:BIT
+
+4 wins – 0 loss<br>
+Total points : 33 points
 
 <details>
     <summary>Details</summary>
