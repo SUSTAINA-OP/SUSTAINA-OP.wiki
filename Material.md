@@ -59,9 +59,9 @@ Main usage areas : Leg frames, Arm frames
         The thickness of about 20 substrates used was checked with a micrometer.
         <ul>
           <li>Maximum thickness : 0.195 mm</li>
-          <li>Minimum thickness : 0.195 mm</li>
-          <li>Maximum thickness difference in one board: 0.298 mm</li>
-          <li>Minimum thickness difference in one board: 0.018 mm</li>
+          <li>Minimum thickness : -0.203 mm</li>
+          <li>Maximum thickness difference in one board : 0.298 mm</li>
+          <li>Minimum thickness difference in one board : 0.018 mm</li>
         </ul>
         <br>
         Detailed results are shown in the table below.
