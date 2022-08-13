@@ -23,9 +23,6 @@
         <a href="https://youtu.be/qpwI2PoAckY">Second Half(Tracking)</a> from CIT Brains YouTube</a>
       </li>
       <li>
-        <a href="https://youtu.be/qpwI2PoAckY">Second Half(Tracking)</a> from CIT Brains YouTube</a>
-      </li>
-      <li>
         <a href="https://www.twitch.tv/videos/1546147785">First Half(Tracking)</a> from RoboCupHumanoidFieldA Twitch</a>
       </li>
       <li>
