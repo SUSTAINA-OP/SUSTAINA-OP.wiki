@@ -21,24 +21,24 @@
 
 <h1>Sponsors</h1>
 
-<h2>KONDO / 近藤科学株式会社</h2>
+<h2>KONDO / 近藤科学</h2>
 
 - <a href="https://kondo-robot.com/">Japanese</a>
 
-<h2>Liberaware / 株式会社Liberaware</h2>
+<h2>Liberaware</h2>
 
 - <a href="https://liberaware.co.jp/">Japanese</a>
 
-<h2>VA Linux Systems Japan / VA Linux Systems Japan株式会社</h2>
+<h2>VA Linux Systems Japan</h2>
 
 - <a href="https://www.valinux.co.jp/">Japanese</a>
 - <a href="https://www.valinux.co.jp/english/">English</a>
 
-<h2>THK / THK株式会社</h2>
+<h2>THK</h2>
 
 - <a href="https://www.thk.com/?q=jp">Japanese</a>
 - <a href="https://www.thk.com/?q=global/node/19374">Global</a>
 
-<h2> 村上電業株式会社</h2>
+<h2>村上電業株式会社</h2>
 
 - <a href="http://www2s.biglobe.ne.jp/~kesaomu/">Japanese</a>
