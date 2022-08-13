@@ -8,7 +8,7 @@ All of SUSTAINA-OP's 3D printed parts are fabricated using FLASHFOGE Creator3.
 
 <small>* Creator3 is not a 3D printer owned by CIT Brains, but a personal possession of the designer.</small>
 
-Information about Frashfoge Creator3 here : https://flashforge.jp/product/creator3/
+Information about Frashfoge Creator3 here : <a href="https://flashforge.jp/product/creator3/">Japanese</a>, <a href="https://www.flashforge-eu.com/flashforge-3d-printers/flashforge-creator-3">English</a>
 
 <img src="https://flashforge.jp/wp/wp-content/themes/flashforge/images/page/product-single/img13.png" width="160px">
 
