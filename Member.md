@@ -23,6 +23,13 @@
     <li>Member since 2019</li>
   </ul>
 
+  <h3>Career</h3>
+  <ul>
+    <li>RoboCup Junior Soccer : 2012~2018</li>
+    <li>FIRST LEGO League Challenge (FLL) : 2011</li>
+    <li>World Robot Olympiad (WRO) : 2017~2018</li>
+  </ul>
+
   <img src="https://user-images.githubusercontent.com/53966390/181204424-4d7bc7fb-c107-4779-be09-0b9bf1bb0880.jpeg" width="320px">
 
 <h1>Additional Members</h1>
