@@ -2,13 +2,13 @@ This page introduces the production environment for parts made with the FDM 3D p
 
 <h1>3D Printer</h1>
 
-<h2>FLASHFOGE Creator3</h2>
+<h2>FLASHFORGE Creator3</h2>
 
-All of SUSTAINA-OP's 3D printed parts are fabricated using FLASHFOGE Creator3.
+All of SUSTAINA-OP's 3D printed parts are fabricated using FLASHFORGE Creator3.
 
 <small>* Creator3 is not a 3D printer owned by CIT Brains, but a personal possession of the designer.</small>
 
-Information about Frashfoge Creator3 here : <a href="https://flashforge.jp/product/creator3/">Japanese</a>, <a href="https://www.flashforge-eu.com/flashforge-3d-printers/flashforge-creator-3">English</a>
+Information about FLASHFORGE Creator3 here :  <a href="https://www.flashforge-eu.com/flashforge-3d-printers/flashforge-creator-3">English</a>, <a href="https://flashforge.jp/product/creator3/">Japanese</a>
 
 <img src="https://flashforge.jp/wp/wp-content/themes/flashforge/images/page/product-single/img13.png" width="160px">
 
@@ -24,6 +24,26 @@ For SUSTAINA-OP part fabrication, the following are desirable: high XYZ accuracy
 	<dt>Direct feed extruder</dt>
 	<dd>Direct feed extruder is a method in which the extruder that extrudes the filament is directly attached to the print head. In this case, the extruder and print head are as close as possible, facilitating the output of soft filaments such as TPU.</dd>
 </dl>
+
+<h1>Slicer software</h1>
+
+Slicer software converts STL and other 3D data into data for 3D printers.
+
+In order for a 3D printer to recognize 3D data, it must be converted to G-code format.
+
+This G-code contains information on how the 3D printer is to be operated.
+
+<h2>FlashPrint</h2>
+
+Since SUSTAINA-OP uses FLASHFORGE's 3D printer "Creator3", the slicer software "FlashPrint" provided by the same manufacturer is used.
+
+<img src="https://flashforge.jp/wp/wp-content/themes/flashforge/images/page/flashprint5/ui_design_img.jpg" width="240px">
+
+Information about FlashPrint5 here : <a href="https://www.flashforge.com/product-detail/FlashPrint-slicer-for-flashforge-fdm-3d-printers">English</a>, <a href="https://flashforge.jp/flashprint5/">Japanese</a>
+
+3D data (STL) and profiles of 3D printed parts used in SUSTAINA-OP can be found in the SUSTAINA-OP repository.
+
+Data Hierarchy : <code>$ [SUSTAINA-OP](https://github.com/citbrains/SUSTAINA-OP)/[3Dprint](https://github.com/citbrains/SUSTAINA-OP/tree/master/3Dprint)/</code>
 
 <h1>Other environments</h1>
 
