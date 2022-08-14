@@ -213,7 +213,7 @@ SUSTAINA-OPでは，サーボモータのXHコネクタケーブルの作成工�
         <th>17</th>
         <td>150</td>
         <td>ID 16 : 左肩 ピッチ軸</td>
-        <td>左側</td>
+        <td>右側</td>
         <td>ID 19 : 首 ヨー軸</td>
         <td>右側</td>
         <td>Black/Black</td>
