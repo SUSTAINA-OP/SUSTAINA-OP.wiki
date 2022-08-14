@@ -132,6 +132,8 @@ LOCTITE 425 is a dark blue, fast-curing, low-strength adhesive designed as a fas
 
 Main usage areas : Screw of camera Lens
 
+<h2>Documents</h2>
+
 <ul>
   <li><a href="https://www.henkel-adhesives.com/jp/en/product/instant-adhesives/loctite_425.html">LOCTITE 425 Product Page (English)</a></li>
   <li><a href="https://www.henkel-adhesives.com/jp/ja/product/instant-adhesives/loctite_425.html">LOCTITE 425 Product Page (Japanese)</a></li>
