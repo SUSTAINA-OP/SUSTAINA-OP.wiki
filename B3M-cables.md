@@ -57,6 +57,8 @@ SUSTAINA-OPでは，サーボモータのXHコネクタケーブルの作成工�
 
 サーボモータケーブルは，下記の表に従って接続してください．
 
+<img src="https://user-images.githubusercontent.com/53966390/184806944-4c366f03-ecfe-43a0-b1a3-24da329aaf1a.png" width="320px">
+
 <table>
     <tr>
         <th>No.</th>
