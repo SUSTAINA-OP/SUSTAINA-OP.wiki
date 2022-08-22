@@ -1,3 +1,10 @@
+<h1>Robot Specification for RoboCup2022</h1>
+
+Publication Date : August 23, 2022
+
+<a href="https://github.com/citbrains/SUSTAINA-OP/files/9396750/SUSTAINA-OP_Specication.pdf">PDF file</a><br>
+<img src="https://user-images.githubusercontent.com/53966390/185994504-83509977-fd17-4d52-9d05-2ab9fc791b6e.png" height="160px">
+
 <h1>Chiba Institute of Technology Open Campus</h1>
 
 Publication Date : July 31, 2022
