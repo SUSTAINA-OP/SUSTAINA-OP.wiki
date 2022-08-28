@@ -6,7 +6,8 @@
       <li><a href="https://github.com/citbrains/SUSTAINA-OP/wiki/Member">Member</a></il>
       <li><a href="https://github.com/citbrains/SUSTAINA-OP/wiki/Overview-of-SUSTAINA-OP">Overview of SUSTAINA-OP</a></il>
       <li><a href="https://github.com/citbrains/SUSTAINA-OP/wiki/Specifications-of-SUSTAINA-OP">Specifications of SUSTAINA-OP</a></il>
-      <li><a href="https://citbrains.github.io/SUSTAINA-OP/autodesk_viewer.html">3D Model Viewer</a></il>
+      <li><a href="https://citbrains.github.io/SUSTAINA-OP/autodesk_viewer.html">3D Model Viewer in Autodesk viewer</a></il>
+      <li><a href="https://citbrains.github.io/SUSTAINA-OP/fusion360_sharing.html">Fusion360 Design sharing</a></il>
     </ul>
   </il>
   <li>RoboCup</il>
