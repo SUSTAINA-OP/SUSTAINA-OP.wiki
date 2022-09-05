@@ -24,6 +24,7 @@
       <li><a href="https://github.com/citbrains/SUSTAINA-OP/wiki/Supporters-&-Sponsors">Supporters & Sponsors</a></il>
       <li><a href="https://citbrains.github.io/SUSTAINA-OP/media_exposure.html">Media exposure</a></il>
       <li><a href="https://github.com/citbrains/SUSTAINA-OP/wiki/Publications">Publications</a></il>
+      <li><a href="https://github.com/citbrains/SUSTAINA-OP/wiki/The-history-of-the-KidSize-robots-in-CIT-Brains">The history of the KidSize robots</a></il>
     </ul>
   </il>
 </ul>
