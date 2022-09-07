@@ -25,6 +25,11 @@
 
 - <a href="https://kondo-robot.com/">Japanese</a>
 
+<h2>株式会社マクニカ</h2>
+
+- <a href="https://www.macnica.co.jp/">Japanese</a>
+- <a href="https://www.macnica.co.jp/en/company/">English</a>
+
 <h2>Liberaware</h2>
 
 - <a href="https://liberaware.co.jp/">Japanese</a>
