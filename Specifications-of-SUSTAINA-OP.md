@@ -26,6 +26,14 @@
   Axis Arrangement Diagram
 </P>
 
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/53966390/189199738-62d5ce9a-b2b9-4cfd-8d1b-ddeb96a6e42e.jpg" height="320px">
+</P>
+
+<p align="center">
+  Overview of The Hardware System
+</P>
+
 <h1 id="name">Name</h1>
 
 SUSTAINA-OP
