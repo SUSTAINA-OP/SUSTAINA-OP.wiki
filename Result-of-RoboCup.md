@@ -3,6 +3,10 @@
 At RoboCup2022, we were able to win first place in 4vs. 4 for the first time in 7 years.
 We also won first place in Dorop-In for the first time.
 
+In the Humanoid League, 14 teams from 11 countries (UK, JP, DE, ID, BR, AU, FR, KR, TH, CA, US) joined.
+
+<small> * In the KidSize League, 11 teams from 10 countries joined.</small>
+
 Information on the RoboCup 2022 Humanoid League can be found here : https://humanoid.robocup.org/hl-2022/results/
 
 <h2>Regular tournament for KidSize (4 vs. 4)</h2>
