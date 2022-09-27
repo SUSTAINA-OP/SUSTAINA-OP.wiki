@@ -20,11 +20,18 @@
     <ul>
       <li><a href="http://www.cit-brains.net/">Website</a></li>
       <li><a href="https://twitter.com/citbrains">Twitter</a></li>
-      <li><a href="https://www.youtube.com/c/CITBrains">YouTube channel</a></li>
+      <li><a href="https://www.youtube.com/c/CITBrains">YouTube</a></li>
       <li><a href="https://github.com/citbrains/SUSTAINA-OP/wiki/Supporters-&-Sponsors">Supporters & Sponsors</a></il>
       <li><a href="https://citbrains.github.io/SUSTAINA-OP/media_exposure.html">Media exposure</a></il>
       <li><a href="https://github.com/citbrains/SUSTAINA-OP/wiki/Publications">Publications</a></il>
-      <li><a href="https://github.com/citbrains/SUSTAINA-OP/wiki/The-history-of-the-KidSize-robots-in-CIT-Brains">The history of the KidSize robots</a></il>
+      <li><a href="https://github.com/citbrains/SUSTAINA-OP/wiki/The-history-of-the-KidSize-robots-in-CIT-Brains">The history of the KidSize robots</a> </il>
+    </ul>
+  </il>
+  <li>Hardware</il>
+    <ul>
+      <li><a href="https://github.com/citbrains/SUSTAINA-OP/wiki/Material">Material</a></li>
+      <li><a href="https://github.com/citbrains/SUSTAINA-OP/wiki/Environment-for-3D-print-parts-fabrication">Environment for 3D print parts fabrication</a></li>
+      <li><a href="https://github.com/citbrains/SUSTAINA-OP/wiki/How-to-install-Autodesk-EAGLE">How to install Autodesk EAGLE</a></li>
     </ul>
   </il>
 </ul>
