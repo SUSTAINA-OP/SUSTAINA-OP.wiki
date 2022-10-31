@@ -38,7 +38,7 @@
   </h2>
 
   <ul>
-    <li>Linux System</li>
+    <li>Walking control, Linux system</li>
     <li>Member since 2019</li>
   </ul>
 
@@ -48,6 +48,23 @@
   </ul>
 
   <img src="https://user-images.githubusercontent.com/53966390/199052628-eb86b736-66c9-456b-955f-09231aa51998.JPG" width="320px">
+
+  <h2>
+    Riku Yokoo
+    <a href="https://github.com/RikuYokoo"><img src="https://img.shields.io/github/followers/RikuYokoo?label=&style=social"></a>
+  </h2>
+
+  <ul>
+    <li>Recognition, Linux system</li>
+    <li>Member since 2019</li>
+  </ul>
+
+  <h3>Career</h3>
+  <ul>
+    <li></li>
+  </ul>
+
+  <img src="https://user-images.githubusercontent.com/53966390/199053444-ee180781-067e-423b-ab93-b7cec5dbbf39.JPG" width="320px">
 
   <h2>
     Yuta Mibuchi
