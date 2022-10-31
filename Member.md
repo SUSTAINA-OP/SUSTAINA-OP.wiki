@@ -32,4 +32,38 @@
 
   <img src="https://user-images.githubusercontent.com/53966390/181204424-4d7bc7fb-c107-4779-be09-0b9bf1bb0880.jpeg" width="320px">
 
+  <h2>
+    Hiroki Noguchi
+    <a href="https://github.com/hiroki-0001"><img src="https://img.shields.io/github/followers/hiroki-0001?label=&style=social"></a>
+  </h2>
+
+  <ul>
+    <li>Linux System</li>
+    <li>Member since 2019</li>
+  </ul>
+
+  <h3>Career</h3>
+  <ul>
+    <li></li>
+  </ul>
+
+  <img src="https://user-images.githubusercontent.com/53966390/199052628-eb86b736-66c9-456b-955f-09231aa51998.JPG" width="320px">
+
+  <h2>
+    Yuta Mibuchi
+    <a href="https://github.com/MibuchiYuta"><img src="https://img.shields.io/github/followers/MibuchiYuta?label=&style=social"></a>
+  </h2>
+
+  <ul>
+    <li>Motion creator</li>
+    <li>Member since 2019</li>
+  </ul>
+
+  <h3>Career</h3>
+  <ul>
+    <li></li>
+  </ul>
+
+  <img src="https://user-images.githubusercontent.com/53966390/199051603-6f1b2cd6-fa18-4d97-8640-91198fe35fc5.png" width="320px">
+
 <h1>Additional Members</h1>
