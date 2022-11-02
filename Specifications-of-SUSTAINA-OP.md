@@ -70,7 +70,7 @@ No data
   - Groin yaw-axis
   - Groin roll-axis
   - Knee upper pitch-axis
-  - Knee under pitch-axis
+  - Knee lower pitch-axis
   - Ankle pitch-axis
 
 <h1 id="sensors">Sensors</h1>
