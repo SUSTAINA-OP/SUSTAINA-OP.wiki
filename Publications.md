@@ -1,3 +1,27 @@
+<h1>Demonstrations and Exhibits at Tokyo Skytree Town(R) Campus of Chiba Institute of Technology</h1>
+
+Publication Date : December 25-26, 2022
+
+<a href="https://github.com/citbrains/SUSTAINA-OP/files/10303658/Team.Publicity.Flyer.at.Tokyo.Skytree.Town.Campus.pdf">PDF file</a><br>
+<a href="https://user-images.githubusercontent.com/53966390/209554134-8c6f2b56-ed2c-4788-976c-c31065bea91a.png">
+  <img src="https://user-images.githubusercontent.com/53966390/209554134-8c6f2b56-ed2c-4788-976c-c31065bea91a.png" height="160px">
+</a>
+<a href="https://user-images.githubusercontent.com/53966390/209554135-b5e852df-3faf-4aa5-975f-f79c1399e3a0.png">
+  <img src="https://user-images.githubusercontent.com/53966390/209554135-b5e852df-3faf-4aa5-975f-f79c1399e3a0.png" height="160px">
+</a>
+
+<h1>Demonstrations and Exhibits at EdgeTech+ 2022</h1>
+
+Publication Date : November 16-18, 2022
+
+<a href="https://github.com/citbrains/SUSTAINA-OP/files/10303660/Team.Publicity.Flyer.at.EdgeTech%2B.2022.pdf">PDF file</a><br>
+<a href="https://user-images.githubusercontent.com/53966390/209554129-5eaddf15-860f-4eba-9695-a64dc7c2ae10.png">
+  <img src="https://user-images.githubusercontent.com/53966390/209554129-5eaddf15-860f-4eba-9695-a64dc7c2ae10.png" height="160px">
+</a>
+<a href="https://user-images.githubusercontent.com/53966390/209554131-eb64c5a8-5e88-4d90-a355-9254289c20e2.png">
+  <img src="https://user-images.githubusercontent.com/53966390/209554131-eb64c5a8-5e88-4d90-a355-9254289c20e2.png" height="160px">
+</a>
+
 <h1>Robot Specification for RoboCup2022</h1>
 
 Publication Date : August 23, 2022
