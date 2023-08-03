@@ -1,1 +1,0 @@
-This SUSTAINA-OP Wiki is written and provided primarily by the designer, Masato Kubotera.
